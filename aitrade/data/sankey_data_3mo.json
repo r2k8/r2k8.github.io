@@ -43,13 +43,6 @@
       "depth": 4
     },
     {
-      "name": "GOOGL",
-      "itemStyle": {
-        "color": "#ef4444"
-      },
-      "depth": 4
-    },
-    {
       "name": "AAPL",
       "itemStyle": {
         "color": "#10b981"
@@ -57,21 +50,14 @@
       "depth": 4
     },
     {
-      "name": "AVGO",
+      "name": "GOOGL",
       "itemStyle": {
         "color": "#ef4444"
       },
       "depth": 4
     },
     {
-      "name": "META",
-      "itemStyle": {
-        "color": "#10b981"
-      },
-      "depth": 4
-    },
-    {
-      "name": "CRM",
+      "name": "AVGO",
       "itemStyle": {
         "color": "#ef4444"
       },
@@ -85,7 +71,21 @@
       "depth": 4
     },
     {
+      "name": "CRM",
+      "itemStyle": {
+        "color": "#ef4444"
+      },
+      "depth": 4
+    },
+    {
       "name": "QCOM",
+      "itemStyle": {
+        "color": "#ef4444"
+      },
+      "depth": 4
+    },
+    {
+      "name": "META",
       "itemStyle": {
         "color": "#ef4444"
       },
@@ -141,44 +141,51 @@
       "depth": 4
     },
     {
-      "name": "Industrials",
+      "name": "Consumer",
       "itemStyle": {
-        "color": "#ef4444"
+        "color": "#10b981"
       },
       "depth": 3
     },
     {
-      "name": "CAT",
+      "name": "TSLA",
       "itemStyle": {
         "color": "#ef4444"
       },
       "depth": 4
     },
     {
-      "name": "BA",
-      "itemStyle": {
-        "color": "#ef4444"
-      },
-      "depth": 4
-    },
-    {
-      "name": "LMT",
+      "name": "AMZN",
       "itemStyle": {
         "color": "#10b981"
       },
       "depth": 4
     },
     {
-      "name": "UNP",
+      "name": "HD",
       "itemStyle": {
         "color": "#10b981"
       },
       "depth": 4
     },
     {
-      "name": "GE",
+      "name": "MCD",
+      "itemStyle": {
+        "color": "#10b981"
+      },
+      "depth": 4
+    },
+    {
+      "name": "NKE",
       "itemStyle": {
         "color": "#ef4444"
+      },
+      "depth": 4
+    },
+    {
+      "name": "SBUX",
+      "itemStyle": {
+        "color": "#10b981"
       },
       "depth": 4
     },
@@ -246,49 +253,42 @@
       "depth": 4
     },
     {
-      "name": "Consumer",
+      "name": "Industrials",
       "itemStyle": {
-        "color": "#10b981"
+        "color": "#ef4444"
       },
       "depth": 3
     },
     {
-      "name": "HD",
-      "itemStyle": {
-        "color": "#10b981"
-      },
-      "depth": 4
-    },
-    {
-      "name": "TSLA",
+      "name": "CAT",
       "itemStyle": {
         "color": "#ef4444"
       },
       "depth": 4
     },
     {
-      "name": "MCD",
-      "itemStyle": {
-        "color": "#10b981"
-      },
-      "depth": 4
-    },
-    {
-      "name": "NKE",
+      "name": "BA",
       "itemStyle": {
         "color": "#ef4444"
       },
       "depth": 4
     },
     {
-      "name": "AMZN",
+      "name": "LMT",
       "itemStyle": {
         "color": "#10b981"
       },
       "depth": 4
     },
     {
-      "name": "SBUX",
+      "name": "GE",
+      "itemStyle": {
+        "color": "#10b981"
+      },
+      "depth": 4
+    },
+    {
+      "name": "UNP",
       "itemStyle": {
         "color": "#10b981"
       },
@@ -344,6 +344,13 @@
       "depth": 4
     },
     {
+      "name": "ARM",
+      "itemStyle": {
+        "color": "#ef4444"
+      },
+      "depth": 4
+    },
+    {
       "name": "CRWD",
       "itemStyle": {
         "color": "#10b981"
@@ -352,20 +359,6 @@
     },
     {
       "name": "ZS",
-      "itemStyle": {
-        "color": "#10b981"
-      },
-      "depth": 4
-    },
-    {
-      "name": "ARM",
-      "itemStyle": {
-        "color": "#ef4444"
-      },
-      "depth": 4
-    },
-    {
-      "name": "NET",
       "itemStyle": {
         "color": "#10b981"
       },
@@ -400,16 +393,23 @@
       "depth": 4
     },
     {
-      "name": "U",
+      "name": "DDOG",
+      "itemStyle": {
+        "color": "#ef4444"
+      },
+      "depth": 4
+    },
+    {
+      "name": "NET",
       "itemStyle": {
         "color": "#10b981"
       },
       "depth": 4
     },
     {
-      "name": "DDOG",
+      "name": "U",
       "itemStyle": {
-        "color": "#ef4444"
+        "color": "#10b981"
       },
       "depth": 4
     },
@@ -484,6 +484,13 @@
       "depth": 1
     },
     {
+      "name": "Real Estate",
+      "itemStyle": {
+        "color": "#10b981"
+      },
+      "depth": 1
+    },
+    {
       "name": "Commodities",
       "itemStyle": {
         "color": "#ef4444"
@@ -517,22 +524,15 @@
         "color": "#ef4444"
       },
       "depth": 2
-    },
-    {
-      "name": "Real Estate",
-      "itemStyle": {
-        "color": "#10b981"
-      },
-      "depth": 1
     }
   ],
   "links": [
     {
       "source": "Global Liquidity",
       "target": "Equities",
-      "value": 11280.9,
-      "net_flow_dollars": -112808991967.90298,
-      "market_cap_delta": -38179745309.67253,
+      "value": 10271.05,
+      "net_flow_dollars": -102710524713.58136,
+      "market_cap_delta": -34554492902.39998,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -541,9 +541,9 @@
     {
       "source": "Equities",
       "target": "USA",
-      "value": 11280.9,
-      "net_flow_dollars": -112808991967.90298,
-      "market_cap_delta": -38179745309.67253,
+      "value": 10271.05,
+      "net_flow_dollars": -102710524713.58136,
+      "market_cap_delta": -34554492902.39998,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -552,9 +552,9 @@
     {
       "source": "USA",
       "target": "Mega-Cap Tech",
-      "value": 1859.02,
-      "net_flow_dollars": -18590241533.683342,
-      "market_cap_delta": -7704625089.750978,
+      "value": 1783.75,
+      "net_flow_dollars": -17837459782.356216,
+      "market_cap_delta": -7353674676.29883,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -563,9 +563,9 @@
     {
       "source": "Mega-Cap Tech",
       "target": "NVDA",
-      "value": 106141.72,
-      "net_flow_dollars": -1061417212744.9224,
-      "market_cap_delta": -2314972875261.8403,
+      "value": 100227.89,
+      "net_flow_dollars": -1002278897062.5802,
+      "market_cap_delta": -2193754773142.0896,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -574,20 +574,9 @@
     {
       "source": "Mega-Cap Tech",
       "target": "AMD",
-      "value": 15199.35,
-      "net_flow_dollars": -151993548940.26364,
-      "market_cap_delta": -143626604567.34604,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Mega-Cap Tech",
-      "target": "GOOGL",
-      "value": 8669.68,
-      "net_flow_dollars": -86696809743.70906,
-      "market_cap_delta": -316833351875.00006,
+      "value": 14070.65,
+      "net_flow_dollars": -140706501694.08994,
+      "market_cap_delta": -137784198850.53143,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -596,9 +585,9 @@
     {
       "source": "Mega-Cap Tech",
       "target": "AAPL",
-      "value": 8334.79,
-      "net_flow_dollars": 83347851058.20215,
-      "market_cap_delta": 549752267665.1997,
+      "value": 8055.09,
+      "net_flow_dollars": 80550858334.23883,
+      "market_cap_delta": 536673321604.6806,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -606,10 +595,10 @@
     },
     {
       "source": "Mega-Cap Tech",
-      "target": "AVGO",
-      "value": 6281.51,
-      "net_flow_dollars": -62815133121.31427,
-      "market_cap_delta": -269805519179.50574,
+      "target": "GOOGL",
+      "value": 7819.1,
+      "net_flow_dollars": -78191028304.70341,
+      "market_cap_delta": -283271629687.4998,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -617,21 +606,10 @@
     },
     {
       "source": "Mega-Cap Tech",
-      "target": "META",
-      "value": 5693.19,
-      "net_flow_dollars": 56931861337.42026,
-      "market_cap_delta": 104390216567.52661,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Mega-Cap Tech",
-      "target": "CRM",
-      "value": 2519.27,
-      "net_flow_dollars": -25192678575.253563,
-      "market_cap_delta": -52329036113.28125,
+      "target": "AVGO",
+      "value": 5391.79,
+      "net_flow_dollars": -53917891612.90336,
+      "market_cap_delta": -229181993127.3896,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -640,9 +618,20 @@
     {
       "source": "Mega-Cap Tech",
       "target": "MSFT",
-      "value": 1998.38,
-      "net_flow_dollars": -19983835316.875675,
-      "market_cap_delta": -126765104741.92433,
+      "value": 4071.1,
+      "net_flow_dollars": -40710999793.43254,
+      "market_cap_delta": -250708219293.37308,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Mega-Cap Tech",
+      "target": "CRM",
+      "value": 2698.26,
+      "net_flow_dollars": -26982622084.400887,
+      "market_cap_delta": -55234436599.121086,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -651,9 +640,20 @@
     {
       "source": "Mega-Cap Tech",
       "target": "QCOM",
-      "value": 998.31,
-      "net_flow_dollars": -9983141751.429348,
-      "market_cap_delta": -18607303265.380863,
+      "value": 865.49,
+      "net_flow_dollars": -8654911490.48327,
+      "market_cap_delta": -16510098693.847664,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Mega-Cap Tech",
+      "target": "META",
+      "value": 277.54,
+      "net_flow_dollars": -2775383429.269254,
+      "market_cap_delta": -5580508209.826862,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -662,9 +662,9 @@
     {
       "source": "USA",
       "target": "Healthcare",
-      "value": 1208.44,
-      "net_flow_dollars": 12084368918.318869,
-      "market_cap_delta": 3547548898.685587,
+      "value": 1166.66,
+      "net_flow_dollars": 11666636992.55245,
+      "market_cap_delta": 3401460105.8697634,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -673,9 +673,9 @@
     {
       "source": "Healthcare",
       "target": "LLY",
-      "value": 4285.37,
-      "net_flow_dollars": 42853676678.32589,
-      "market_cap_delta": 266671282175.5077,
+      "value": 4062.24,
+      "net_flow_dollars": 40622409617.204666,
+      "market_cap_delta": 252392656725.9416,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -684,9 +684,9 @@
     {
       "source": "Healthcare",
       "target": "UNH",
-      "value": 1151.17,
-      "net_flow_dollars": -11511726085.59549,
-      "market_cap_delta": -35177859739.41359,
+      "value": 996.36,
+      "net_flow_dollars": -9963626857.70916,
+      "market_cap_delta": -29909241317.845608,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -695,9 +695,9 @@
     {
       "source": "Healthcare",
       "target": "ABBV",
-      "value": 1019.8,
-      "net_flow_dollars": 10198042615.278236,
-      "market_cap_delta": 74116136606.43675,
+      "value": 977.04,
+      "net_flow_dollars": 9770401872.216331,
+      "market_cap_delta": 71712212954.03275,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -706,9 +706,9 @@
     {
       "source": "Healthcare",
       "target": "MRK",
-      "value": 195.17,
-      "net_flow_dollars": -1951733747.0200481,
-      "market_cap_delta": -11512713914.292152,
+      "value": 232.88,
+      "net_flow_dollars": -2328786745.4899015,
+      "market_cap_delta": -13780717377.253775,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -717,9 +717,9 @@
     {
       "source": "Healthcare",
       "target": "PFE",
-      "value": 144.28,
-      "net_flow_dollars": 1442819935.8454347,
-      "market_cap_delta": 5272365572.753663,
+      "value": 92.12,
+      "net_flow_dollars": 921167010.8031628,
+      "market_cap_delta": 3391412971.134994,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -728,196 +728,20 @@
     {
       "source": "Healthcare",
       "target": "JNJ",
-      "value": 40.32,
-      "net_flow_dollars": -403240852.550515,
-      "market_cap_delta": -3081365956.3135047,
+      "value": 15.92,
+      "net_flow_dollars": -159245928.74262094,
+      "market_cap_delta": -1203687457.7227716,
       "lineStyle": {
         "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "USA",
-      "target": "Industrials",
-      "value": 370.75,
-      "net_flow_dollars": -3707543695.449294,
-      "market_cap_delta": -1045188316.2707504,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Industrials",
-      "target": "CAT",
-      "value": 3401.69,
-      "net_flow_dollars": -34016862519.484688,
-      "market_cap_delta": -118553487428.18724,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Industrials",
-      "target": "BA",
-      "value": 1908.75,
-      "net_flow_dollars": -19087549979.97191,
-      "market_cap_delta": -37094583142.41917,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Industrials",
-      "target": "LMT",
-      "value": 580.89,
-      "net_flow_dollars": 5808892662.57972,
-      "market_cap_delta": 20065065286.30469,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Industrials",
-      "target": "UNP",
-      "value": 68.34,
-      "net_flow_dollars": 683395817.1533388,
-      "market_cap_delta": 3298089808.800007,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Industrials",
-      "target": "GE",
-      "value": 4.04,
-      "net_flow_dollars": -40422191.6613845,
-      "market_cap_delta": -206679214.1114602,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "USA",
-      "target": "Financials",
-      "value": 200.36,
-      "net_flow_dollars": -2003599547.8953705,
-      "market_cap_delta": -830437753.2679663,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "BAC",
-      "value": 2523.34,
-      "net_flow_dollars": -25233373872.87657,
-      "market_cap_delta": -109368306427.76999,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "V",
-      "value": 2276.78,
-      "net_flow_dollars": 22767754378.462082,
-      "market_cap_delta": 118695493493.51987,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "GS",
-      "value": 2218.92,
-      "net_flow_dollars": -22189179164.412884,
-      "market_cap_delta": -66426490098.38794,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "MA",
-      "value": 1607.63,
-      "net_flow_dollars": 16076341145.884436,
-      "market_cap_delta": 92120562059.9222,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "JPM",
-      "value": 1262.08,
-      "net_flow_dollars": -12620782086.221931,
-      "market_cap_delta": -111482490429.5308,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "WFC",
-      "value": 526.94,
-      "net_flow_dollars": -5269426969.468008,
-      "market_cap_delta": -25665809217.245792,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "BX",
-      "value": 303.92,
-      "net_flow_dollars": -3039191309.952319,
-      "market_cap_delta": -10320321934.13576,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Financials",
-      "target": "BLK",
-      "value": 119.43,
-      "net_flow_dollars": 1194332599.507744,
-      "market_cap_delta": 6132147261.7245245,
-      "lineStyle": {
-        "color": "#10b981",
         "opacity": 0.35
       }
     },
     {
       "source": "USA",
       "target": "Consumer",
-      "value": 153.19,
-      "net_flow_dollars": 1531948065.3762684,
-      "market_cap_delta": 384809893.58642644,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Consumer",
-      "target": "HD",
-      "value": 830.45,
-      "net_flow_dollars": 8304506796.283951,
-      "market_cap_delta": 34655401229.82187,
+      "value": 207.54,
+      "net_flow_dollars": 2075410605.1605194,
+      "market_cap_delta": 511075139.9050911,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -926,31 +750,9 @@
     {
       "source": "Consumer",
       "target": "TSLA",
-      "value": 781.91,
-      "net_flow_dollars": -7819080269.0193,
-      "market_cap_delta": -13676494241.72033,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Consumer",
-      "target": "MCD",
-      "value": 764.25,
-      "net_flow_dollars": 7642501978.821319,
-      "market_cap_delta": 19437316157.528214,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Consumer",
-      "target": "NKE",
-      "value": 622.17,
-      "net_flow_dollars": -6221667898.325142,
-      "market_cap_delta": -4478585120.513558,
+      "value": 4021.22,
+      "net_flow_dollars": -40212204900.66926,
+      "market_cap_delta": -74272365231.6358,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -959,9 +761,9 @@
     {
       "source": "Consumer",
       "target": "AMZN",
-      "value": 519.06,
-      "net_flow_dollars": 5190645409.128372,
-      "market_cap_delta": 26600241034.969376,
+      "value": 1109.02,
+      "net_flow_dollars": 11090182938.312695,
+      "market_cap_delta": 55687530279.58272,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -969,10 +771,208 @@
     },
     {
       "source": "Consumer",
+      "target": "HD",
+      "value": 976.21,
+      "net_flow_dollars": 9762091649.091341,
+      "market_cap_delta": 40083719889.66458,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Consumer",
+      "target": "MCD",
+      "value": 805.24,
+      "net_flow_dollars": 8052446247.124298,
+      "market_cap_delta": 20340707706.543583,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Consumer",
+      "target": "NKE",
+      "value": 362.2,
+      "net_flow_dollars": -3622034908.2270823,
+      "market_cap_delta": -2528234261.7000017,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Consumer",
       "target": "SBUX",
-      "value": 262.75,
-      "net_flow_dollars": 2627523447.4774003,
-      "market_cap_delta": 7456257479.309076,
+      "value": 331.23,
+      "net_flow_dollars": 3312301954.983212,
+      "market_cap_delta": 9166406087.585442,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "USA",
+      "target": "Financials",
+      "value": 185.25,
+      "net_flow_dollars": -1852453897.12708,
+      "market_cap_delta": -759762019.104963,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "BAC",
+      "value": 2566.59,
+      "net_flow_dollars": -25665904232.440594,
+      "market_cap_delta": -111990401643.37505,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "V",
+      "value": 2438.5,
+      "net_flow_dollars": 24385034265.50163,
+      "market_cap_delta": 124731149746.01985,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "GS",
+      "value": 2056.06,
+      "net_flow_dollars": -20560561206.796753,
+      "market_cap_delta": -61312532970.63605,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "MA",
+      "value": 1675.3,
+      "net_flow_dollars": 16752954810.621586,
+      "market_cap_delta": 94420566857.69635,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "JPM",
+      "value": 1265.12,
+      "net_flow_dollars": -12651189139.12514,
+      "market_cap_delta": -111588705084.75829,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "WFC",
+      "value": 610.12,
+      "net_flow_dollars": -6101247862.193403,
+      "market_cap_delta": -30994100858.656944,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "BX",
+      "value": 231.28,
+      "net_flow_dollars": -2312806167.244753,
+      "market_cap_delta": -7616309085.157791,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Financials",
+      "target": "BLK",
+      "value": 206.74,
+      "net_flow_dollars": 2067433644.9094305,
+      "market_cap_delta": 10420493957.121227,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "USA",
+      "target": "Industrials",
+      "value": 159.11,
+      "net_flow_dollars": -1591123619.320618,
+      "market_cap_delta": -438569209.83032125,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Industrials",
+      "target": "CAT",
+      "value": 3216.55,
+      "net_flow_dollars": -32165516248.77678,
+      "market_cap_delta": -110138343974.40654,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Industrials",
+      "target": "BA",
+      "value": 1842.26,
+      "net_flow_dollars": -18422583923.99372,
+      "market_cap_delta": -34883651195.53058,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Industrials",
+      "target": "LMT",
+      "value": 661.53,
+      "net_flow_dollars": 6615301623.568829,
+      "market_cap_delta": 22488301140.02382,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Industrials",
+      "target": "GE",
+      "value": 428.91,
+      "net_flow_dollars": 4289099433.982493,
+      "market_cap_delta": 21390379719.036304,
+      "lineStyle": {
+        "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Industrials",
+      "target": "UNP",
+      "value": 103.56,
+      "net_flow_dollars": 1035566326.4105383,
+      "market_cap_delta": 4938213702.926596,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -981,9 +981,9 @@
     {
       "source": "USA",
       "target": "AI & Cloud Growth",
-      "value": 1,
-      "net_flow_dollars": -5238672.390573746,
-      "market_cap_delta": -124980.92651362924,
+      "value": 31.61,
+      "net_flow_dollars": -316136418.0793594,
+      "market_cap_delta": -7499958.038330057,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -992,9 +992,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "MU",
-      "value": 49927.26,
-      "net_flow_dollars": -499272625650.7177,
-      "market_cap_delta": -380327809921.0727,
+      "value": 43389.62,
+      "net_flow_dollars": -433896230033.0314,
+      "market_cap_delta": -327644167424.11993,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1003,9 +1003,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "INTC",
-      "value": 26480.85,
-      "net_flow_dollars": -264808536475.37494,
-      "market_cap_delta": -261072808110.0464,
+      "value": 25428.39,
+      "net_flow_dollars": -254283937990.86874,
+      "market_cap_delta": -258787354055.0232,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1014,9 +1014,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "TSM",
-      "value": 7245.69,
-      "net_flow_dollars": -72456922856.83731,
-      "market_cap_delta": -525700826698.1145,
+      "value": 6980.78,
+      "net_flow_dollars": -69807848533.58063,
+      "market_cap_delta": -487165446313.2828,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1025,9 +1025,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "PANW",
-      "value": 5259.07,
-      "net_flow_dollars": 52590670911.79006,
-      "market_cap_delta": 110120717973.6328,
+      "value": 4888.74,
+      "net_flow_dollars": 48887357496.00592,
+      "market_cap_delta": 99152165991.21092,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -1036,9 +1036,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "ASML",
-      "value": 3592.4,
-      "net_flow_dollars": -35924032858.74259,
-      "market_cap_delta": -167764655438.9082,
+      "value": 3597.36,
+      "net_flow_dollars": -35973568276.96112,
+      "market_cap_delta": -161983372371.60513,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1047,9 +1047,20 @@
     {
       "source": "AI & Cloud Growth",
       "target": "SMCI",
-      "value": 3385.54,
-      "net_flow_dollars": -33855351189.232018,
-      "market_cap_delta": -11813354316.049885,
+      "value": 2925.07,
+      "net_flow_dollars": -29250700318.735836,
+      "market_cap_delta": -9927963593.774378,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "AI & Cloud Growth",
+      "target": "ARM",
+      "value": 2890.56,
+      "net_flow_dollars": -28905557145.62082,
+      "market_cap_delta": -110306300653.07617,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1058,9 +1069,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "CRWD",
-      "value": 3140.31,
-      "net_flow_dollars": 31403063514.28209,
-      "market_cap_delta": 48654473078.88154,
+      "value": 2617.85,
+      "net_flow_dollars": 26178524542.83632,
+      "market_cap_delta": 39750102782.760414,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -1069,31 +1080,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "ZS",
-      "value": 3085.55,
-      "net_flow_dollars": 30855503276.067146,
-      "market_cap_delta": 20585020403.97085,
-      "lineStyle": {
-        "color": "#10b981",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "AI & Cloud Growth",
-      "target": "ARM",
-      "value": 3084.21,
-      "net_flow_dollars": -30842113591.336304,
-      "market_cap_delta": -115667007836.91405,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "AI & Cloud Growth",
-      "target": "NET",
-      "value": 2228.04,
-      "net_flow_dollars": 22280376824.38019,
-      "market_cap_delta": 29778606492.183815,
+      "value": 2587.78,
+      "net_flow_dollars": 25877811707.320755,
+      "market_cap_delta": 17885106730.814575,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -1102,9 +1091,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "PLTR",
-      "value": 1807.6,
-      "net_flow_dollars": 18075986152.38797,
-      "market_cap_delta": 32570675191.216347,
+      "value": 2424.05,
+      "net_flow_dollars": 24240479883.354088,
+      "market_cap_delta": 43550605285.48725,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -1113,9 +1102,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "SOFI",
-      "value": 1277.67,
-      "net_flow_dollars": -12776737283.215483,
-      "market_cap_delta": -6398353502.72737,
+      "value": 1101.04,
+      "net_flow_dollars": -11010372160.243414,
+      "market_cap_delta": -5191361887.017366,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1124,9 +1113,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "MDB",
-      "value": 1064.55,
-      "net_flow_dollars": -10645477048.07242,
-      "market_cap_delta": -7038093839.732849,
+      "value": 1054.6,
+      "net_flow_dollars": -10545996030.740808,
+      "market_cap_delta": -7063051025.807659,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1135,9 +1124,9 @@
     {
       "source": "AI & Cloud Growth",
       "target": "SNOW",
-      "value": 938.73,
-      "net_flow_dollars": -9387349979.426651,
-      "market_cap_delta": -13257764434.814453,
+      "value": 995.86,
+      "net_flow_dollars": -9958600718.555704,
+      "market_cap_delta": -13977291478.51563,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1145,10 +1134,21 @@
     },
     {
       "source": "AI & Cloud Growth",
-      "target": "U",
-      "value": 594.76,
-      "net_flow_dollars": 5947576958.287426,
-      "market_cap_delta": 4243003067.5459785,
+      "target": "DDOG",
+      "value": 854.9,
+      "net_flow_dollars": -8549000260.687698,
+      "market_cap_delta": -13640695796.89238,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "AI & Cloud Growth",
+      "target": "NET",
+      "value": 775.79,
+      "net_flow_dollars": 7757949582.284548,
+      "market_cap_delta": 11514830720.39618,
       "lineStyle": {
         "color": "#10b981",
         "opacity": 0.35
@@ -1156,21 +1156,21 @@
     },
     {
       "source": "AI & Cloud Growth",
-      "target": "DDOG",
-      "value": 488.0,
-      "net_flow_dollars": -4879983939.538334,
-      "market_cap_delta": -7201503507.542999,
+      "target": "U",
+      "value": 732.99,
+      "net_flow_dollars": 7329904754.570862,
+      "market_cap_delta": 5152851988.718865,
       "lineStyle": {
-        "color": "#ef4444",
+        "color": "#10b981",
         "opacity": 0.35
       }
     },
     {
       "source": "AI & Cloud Growth",
       "target": "AI",
-      "value": 145.07,
-      "net_flow_dollars": -1450723007.77898,
-      "market_cap_delta": -732924181.2393767,
+      "value": 150.19,
+      "net_flow_dollars": -1501938798.8512769,
+      "market_cap_delta": -743933741.7206235,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1179,9 +1179,9 @@
     {
       "source": "Equities",
       "target": "Emerging Markets",
-      "value": 411.74,
-      "net_flow_dollars": -4117372518.746988,
-      "market_cap_delta": -10451543062.768278,
+      "value": 386.45,
+      "net_flow_dollars": -3864453311.130577,
+      "market_cap_delta": -9515584986.947926,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1190,9 +1190,9 @@
     {
       "source": "Equities",
       "target": "Europe",
-      "value": 65.18,
-      "net_flow_dollars": -651768024.8937677,
-      "market_cap_delta": -1246851971.6074407,
+      "value": 49.1,
+      "net_flow_dollars": -490966135.77804166,
+      "market_cap_delta": -925264927.6720492,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1201,9 +1201,9 @@
     {
       "source": "Equities",
       "target": "Asia-Pacific",
-      "value": 41.54,
-      "net_flow_dollars": -415422520.33789873,
-      "market_cap_delta": -252571632.9111329,
+      "value": 34.45,
+      "net_flow_dollars": -344483456.7289801,
+      "market_cap_delta": -223874457.6138915,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1212,9 +1212,9 @@
     {
       "source": "Global Liquidity",
       "target": "Crypto",
-      "value": 5502.05,
-      "net_flow_dollars": -55020523397.04046,
-      "market_cap_delta": -17539999618.530273,
+      "value": 5097.75,
+      "net_flow_dollars": -50977542202.63741,
+      "market_cap_delta": -15919999160.766602,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1223,9 +1223,9 @@
     {
       "source": "Crypto",
       "target": "MicroStrategy",
-      "value": 8766.42,
-      "net_flow_dollars": -87664243842.27951,
-      "market_cap_delta": -29601227865.712013,
+      "value": 7922.66,
+      "net_flow_dollars": -79226622362.10518,
+      "market_cap_delta": -25693801286.287987,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1234,9 +1234,9 @@
     {
       "source": "Crypto",
       "target": "Bitcoin",
-      "value": 5502.05,
-      "net_flow_dollars": -55020523397.04046,
-      "market_cap_delta": -17539999618.530273,
+      "value": 5097.75,
+      "net_flow_dollars": -50977542202.63741,
+      "market_cap_delta": -15919999160.766602,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1245,9 +1245,9 @@
     {
       "source": "Crypto",
       "target": "Coinbase",
-      "value": 3615.52,
-      "net_flow_dollars": -36155233969.5156,
-      "market_cap_delta": -17958769541.950996,
+      "value": 3199.58,
+      "net_flow_dollars": -31995835130.6498,
+      "market_cap_delta": -15063709189.463667,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1256,9 +1256,9 @@
     {
       "source": "Crypto",
       "target": "Ethereum",
-      "value": 2521.14,
-      "net_flow_dollars": -25211435218.004723,
-      "market_cap_delta": -23750000152.587887,
+      "value": 2262.42,
+      "net_flow_dollars": -22624156658.369232,
+      "market_cap_delta": -21740000000.000004,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1267,64 +1267,9 @@
     {
       "source": "Global Liquidity",
       "target": "Fixed Income",
-      "value": 418.34,
-      "net_flow_dollars": -4183416330.2219,
-      "market_cap_delta": -199654301.30004913,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Global Liquidity",
-      "target": "Commodities",
-      "value": 13.97,
-      "net_flow_dollars": -139699392.3420663,
-      "market_cap_delta": -318603898.0102537,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Commodities",
-      "target": "Gold",
-      "value": 2810.3,
-      "net_flow_dollars": -28103012359.82831,
-      "market_cap_delta": -14345136812.988287,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Commodities",
-      "target": "Silver",
-      "value": 1912.37,
-      "net_flow_dollars": -19123704255.98644,
-      "market_cap_delta": -6368041784.790936,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Commodities",
-      "target": "Crude Oil",
-      "value": 277.01,
-      "net_flow_dollars": -2770108877.4710674,
-      "market_cap_delta": -1055226218.0786134,
-      "lineStyle": {
-        "color": "#ef4444",
-        "opacity": 0.35
-      }
-    },
-    {
-      "source": "Commodities",
-      "target": "Copper",
-      "value": 20.83,
-      "net_flow_dollars": -208259054.84537718,
-      "market_cap_delta": -7430000610.3515625,
+      "value": 151.98,
+      "net_flow_dollars": -1519780169.1935961,
+      "market_cap_delta": -72402033.47778364,
       "lineStyle": {
         "color": "#ef4444",
         "opacity": 0.35
@@ -1333,11 +1278,66 @@
     {
       "source": "Global Liquidity",
       "target": "Real Estate",
-      "value": 1,
-      "net_flow_dollars": 75.14299459203764,
-      "market_cap_delta": 112.97027091241763,
+      "value": 33.58,
+      "net_flow_dollars": 335775139.02939045,
+      "market_cap_delta": 496042077.39890707,
       "lineStyle": {
         "color": "#10b981",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Global Liquidity",
+      "target": "Commodities",
+      "value": 15.09,
+      "net_flow_dollars": -150908625.83739838,
+      "market_cap_delta": -347568050.9948732,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Commodities",
+      "target": "Gold",
+      "value": 2585.85,
+      "net_flow_dollars": -25858488953.556168,
+      "market_cap_delta": -13181594224.243168,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Commodities",
+      "target": "Silver",
+      "value": 1794.46,
+      "net_flow_dollars": -17944562201.49607,
+      "market_cap_delta": -6217804781.7524605,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Commodities",
+      "target": "Crude Oil",
+      "value": 385.14,
+      "net_flow_dollars": -3851448445.5477204,
+      "market_cap_delta": -1518524854.6142576,
+      "lineStyle": {
+        "color": "#ef4444",
+        "opacity": 0.35
+      }
+    },
+    {
+      "source": "Commodities",
+      "target": "Copper",
+      "value": 19.93,
+      "net_flow_dollars": -199319104.50416577,
+      "market_cap_delta": -7279999542.236326,
+      "lineStyle": {
+        "color": "#ef4444",
         "opacity": 0.35
       }
     }
@@ -1345,28 +1345,55 @@
   "regime_summary": {
     "title": "Bear Market (Selling)",
     "liquidity": "Flowing OUT (Negative)",
-    "inflow": "AAPL / META / PANW / LLY / CRWD",
+    "inflow": "AAPL / PANW / LLY / CRWD / ZS",
     "outflow": "NVDA / MU / INTC / AMD / SPY",
     "health": "Optimal"
   },
   "discovery_radar": [
-    {
-      "symbol": "ATEN",
-      "name": "A10 Networks, Inc.",
-      "sector": "Technology",
-      "rev_growth": 0.226,
-      "earn_growth": 0.356,
-      "dollar_volume": 1769050528.4856193,
-      "price_change": 0.6402936876306332
-    },
     {
       "symbol": "QNST",
       "name": "QuinStreet, Inc.",
       "sector": "Communication Services",
       "rev_growth": 0.458,
       "earn_growth": 2.668,
-      "dollar_volume": 772093424.2590882,
-      "price_change": 0.22234515384235226
+      "dollar_volume": 791221829.9387436,
+      "price_change": 0.2626547110764596
+    },
+    {
+      "symbol": "CHWY",
+      "name": "Chewy, Inc.",
+      "sector": "Consumer Cyclical",
+      "rev_growth": 0.073,
+      "earn_growth": 0.415,
+      "dollar_volume": 10294373818.020895,
+      "price_change": 0.2713252607598362
+    },
+    {
+      "symbol": "RRC",
+      "name": "Range Resources Corporation",
+      "sector": "Energy",
+      "rev_growth": 0.197,
+      "earn_growth": 0.236,
+      "dollar_volume": 9679327365.710901,
+      "price_change": 0.20495922781373527
+    },
+    {
+      "symbol": "ENSG",
+      "name": "The Ensign Group, Inc.",
+      "sector": "Healthcare",
+      "rev_growth": 0.145,
+      "earn_growth": 0.239,
+      "dollar_volume": 2980448495.0754824,
+      "price_change": 0.1227293685252133
+    },
+    {
+      "symbol": "ATEN",
+      "name": "A10 Networks, Inc.",
+      "sector": "Technology",
+      "rev_growth": 0.226,
+      "earn_growth": 0.356,
+      "dollar_volume": 1831308043.6886096,
+      "price_change": 0.517144034302201
     },
     {
       "symbol": "PVH",
@@ -1374,8 +1401,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": -0.01,
       "earn_growth": 14.091,
-      "dollar_volume": 3750343356.8323174,
-      "price_change": 0.3369351198858602
+      "dollar_volume": 3721821364.355124,
+      "price_change": 0.3897241145011334
     },
     {
       "symbol": "PRG",
@@ -1383,8 +1410,8 @@
       "sector": "Industrials",
       "rev_growth": 0.256,
       "earn_growth": 0.113,
-      "dollar_volume": 1210763340.7087126,
-      "price_change": 0.17305667460465637
+      "dollar_volume": 1209617077.070199,
+      "price_change": 0.18674854846233804
     },
     {
       "symbol": "AMTM",
@@ -1392,8 +1419,8 @@
       "sector": "Industrials",
       "rev_growth": -0.078,
       "earn_growth": 3.425,
-      "dollar_volume": 2189465735.3543544,
-      "price_change": 0.2348560496143693
+      "dollar_volume": 2216067341.148217,
+      "price_change": 0.2734334620708385
     },
     {
       "symbol": "CVLT",
@@ -1401,8 +1428,8 @@
       "sector": "Technology",
       "rev_growth": 0.131,
       "earn_growth": 1.091,
-      "dollar_volume": 5285941984.896673,
-      "price_change": 0.34710553311700926
+      "dollar_volume": 5315266423.028802,
+      "price_change": 0.31794018131901064
     },
     {
       "symbol": "BOX",
@@ -1410,8 +1437,8 @@
       "sector": "Technology",
       "rev_growth": 0.106,
       "earn_growth": 2.351,
-      "dollar_volume": 5418461768.24562,
-      "price_change": 0.45335272519303493
+      "dollar_volume": 5490290327.66646,
+      "price_change": 0.4047550235702943
     },
     {
       "symbol": "DKS",
@@ -1419,8 +1446,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": 0.232,
       "earn_growth": 1.174,
-      "dollar_volume": 17879662564.764244,
-      "price_change": 0.06882220841232196
+      "dollar_volume": 17640298353.204716,
+      "price_change": 0.04731552316245725
     },
     {
       "symbol": "ANF",
@@ -1428,8 +1455,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": 0.112,
       "earn_growth": 0.619,
-      "dollar_volume": 10258869675.71123,
-      "price_change": 0.18536617579079437
+      "dollar_volume": 10109293435.670832,
+      "price_change": 0.1476196658291482
     },
     {
       "symbol": "CROX",
@@ -1437,8 +1464,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": 0.046,
       "earn_growth": 0.674,
-      "dollar_volume": 8187245895.374956,
-      "price_change": 0.37595099552156214
+      "dollar_volume": 8178910353.770789,
+      "price_change": 0.40930774649917856
     },
     {
       "symbol": "ROIV",
@@ -1446,8 +1473,8 @@
       "sector": "Healthcare",
       "rev_growth": 21.356,
       "earn_growth": 0,
-      "dollar_volume": 13780326144.52864,
-      "price_change": 0.12343294296338228
+      "dollar_volume": 13712440739.805752,
+      "price_change": 0.09543169665296686
     },
     {
       "symbol": "ENR",
@@ -1455,8 +1482,8 @@
       "sector": "Industrials",
       "rev_growth": -0.048,
       "earn_growth": 0.982,
-      "dollar_volume": 1170998537.0734568,
-      "price_change": 0.28428568158830914
+      "dollar_volume": 1187834802.4197648,
+      "price_change": 0.3440593870559542
     },
     {
       "symbol": "CBRL",
@@ -1464,17 +1491,17 @@
       "sector": "Consumer Cyclical",
       "rev_growth": 0.037,
       "earn_growth": 0,
-      "dollar_volume": 3135095751.458387,
-      "price_change": 0.3669447070997353
+      "dollar_volume": 3140499925.920086,
+      "price_change": 0.3182795758587641
     },
     {
       "symbol": "UNFI",
       "name": "United Natural Foods, Inc.",
       "sector": "Consumer Defensive",
-      "rev_growth": -0.007,
+      "rev_growth": -0.008,
       "earn_growth": 0,
-      "dollar_volume": 1274981147.0609205,
-      "price_change": 0.23280657444131844
+      "dollar_volume": 1285954246.7278383,
+      "price_change": 0.246357284781912
     },
     {
       "symbol": "MBGL",
@@ -1482,8 +1509,8 @@
       "sector": "Technology",
       "rev_growth": 0.074,
       "earn_growth": -0.417,
-      "dollar_volume": 4227238697.818191,
-      "price_change": 0.22807021261888175
+      "dollar_volume": 4299503707.015435,
+      "price_change": 0.24392712164504315
     },
     {
       "symbol": "WWW",
@@ -1491,8 +1518,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": 0.075,
       "earn_growth": 1.609,
-      "dollar_volume": 1022075443.6851677,
-      "price_change": 0.23391520055452186
+      "dollar_volume": 1033187929.011972,
+      "price_change": 0.2894333960633913
     },
     {
       "symbol": "CRVL",
@@ -1500,8 +1527,8 @@
       "sector": "Financial Services",
       "rev_growth": 0.115,
       "earn_growth": 0.241,
-      "dollar_volume": 678379490.2486417,
-      "price_change": 0.32791489005987234
+      "dollar_volume": 675459446.5133587,
+      "price_change": 0.34843462278583126
     },
     {
       "symbol": "MIR",
@@ -1509,8 +1536,8 @@
       "sector": "Industrials",
       "rev_growth": 0.245,
       "earn_growth": 2.0,
-      "dollar_volume": 3602693590.9182262,
-      "price_change": 0.08924351685436048
+      "dollar_volume": 3659968973.1440496,
+      "price_change": 0.17509029402199197
     },
     {
       "symbol": "TGTX",
@@ -1518,8 +1545,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.607,
       "earn_growth": -0.856,
-      "dollar_volume": 5477417184.989778,
-      "price_change": 0.2075708209292025
+      "dollar_volume": 5512921940.389198,
+      "price_change": 0.2759378473363878
     },
     {
       "symbol": "RGLD",
@@ -1527,8 +1554,8 @@
       "sector": "Basic Materials",
       "rev_growth": 0.848,
       "earn_growth": 0.396,
-      "dollar_volume": 7275663127.938024,
-      "price_change": 0.010291913986279011
+      "dollar_volume": 7313998777.449201,
+      "price_change": 0.033137770375466516
     },
     {
       "symbol": "EXEL",
@@ -1536,8 +1563,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.102,
       "earn_growth": 0.232,
-      "dollar_volume": 6865245330.052119,
-      "price_change": 0.190740387878365
+      "dollar_volume": 6895061422.756521,
+      "price_change": 0.18463909607613743
     },
     {
       "symbol": "VCEL",
@@ -1545,8 +1572,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.265,
       "earn_growth": 1.7,
-      "dollar_volume": 1627368167.6604686,
-      "price_change": 0.609774816975745
+      "dollar_volume": 1640588612.049966,
+      "price_change": 0.5968196543096487
     },
     {
       "symbol": "CERT",
@@ -1554,8 +1581,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.044,
       "earn_growth": 2.852,
-      "dollar_volume": 1273393649.0053449,
-      "price_change": 0.4341085764172773
+      "dollar_volume": 1278680125.1672149,
+      "price_change": 0.4246395656040737
     },
     {
       "symbol": "AMPH",
@@ -1563,8 +1590,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.082,
       "earn_growth": 1.351,
-      "dollar_volume": 649662930.1791711,
-      "price_change": 0.2948103154844142
+      "dollar_volume": 653339600.1394417,
+      "price_change": 0.29383678237597155
     },
     {
       "symbol": "PGNY",
@@ -1572,8 +1599,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.089,
       "earn_growth": 1.133,
-      "dollar_volume": 1573280419.4922726,
-      "price_change": 0.3797421393912581
+      "dollar_volume": 1578303123.7182884,
+      "price_change": 0.37794981312259457
     },
     {
       "symbol": "TREX",
@@ -1581,8 +1608,8 @@
       "sector": "Industrials",
       "rev_growth": 0.26,
       "earn_growth": 0.075,
-      "dollar_volume": 4564752877.32214,
-      "price_change": 0.16841419131644375
+      "dollar_volume": 4540692376.842794,
+      "price_change": 0.17472529149317478
     },
     {
       "symbol": "LIVN",
@@ -1590,8 +1617,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.099,
       "earn_growth": -0.782,
-      "dollar_volume": 2815222427.319963,
-      "price_change": 0.21970260601209143
+      "dollar_volume": 2818690064.5773907,
+      "price_change": 0.2663118832920585
     },
     {
       "symbol": "RDNT",
@@ -1599,8 +1626,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.221,
       "earn_growth": -0.286,
-      "dollar_volume": 2406404289.3011546,
-      "price_change": 0.0011116166702489043
+      "dollar_volume": 2416013900.3072205,
+      "price_change": -0.008325119524525604
     },
     {
       "symbol": "RELY",
@@ -1608,8 +1635,8 @@
       "sector": "Technology",
       "rev_growth": 0.215,
       "earn_growth": 6.5,
-      "dollar_volume": 3821062802.46642,
-      "price_change": -0.0064438148894906564
+      "dollar_volume": 3797173609.240989,
+      "price_change": 0.019941804614065084
     },
     {
       "symbol": "THC",
@@ -1617,8 +1644,8 @@
       "sector": "Healthcare",
       "rev_growth": 0.065,
       "earn_growth": 2.215,
-      "dollar_volume": 10172380460.727755,
-      "price_change": 0.06419363252299178
+      "dollar_volume": 10003355547.994595,
+      "price_change": 0.03285273311927454
     },
     {
       "symbol": "FRPT",
@@ -1626,8 +1653,8 @@
       "sector": "Consumer Defensive",
       "rev_growth": 0.1,
       "earn_growth": -0.687,
-      "dollar_volume": 3480208177.347157,
-      "price_change": -0.05885850631949736
+      "dollar_volume": 3454926235.823648,
+      "price_change": -0.055051356620544424
     },
     {
       "symbol": "ADT",
@@ -1635,8 +1662,8 @@
       "sector": "Industrials",
       "rev_growth": 0.039,
       "earn_growth": 0.157,
-      "dollar_volume": 7254420213.340389,
-      "price_change": 0.37534630265592545
+      "dollar_volume": 7372009898.486847,
+      "price_change": 0.40851068158521725
     },
     {
       "symbol": "COTY",
@@ -1644,8 +1671,8 @@
       "sector": "Consumer Defensive",
       "rev_growth": -0.014,
       "earn_growth": 0.714,
-      "dollar_volume": 1015129254.2561634,
-      "price_change": 0.5942029331041421
+      "dollar_volume": 1020342003.9356215,
+      "price_change": 0.6133829563523757
     },
     {
       "symbol": "SMPL",
@@ -1653,8 +1680,8 @@
       "sector": "Consumer Defensive",
       "rev_growth": -0.097,
       "earn_growth": 0,
-      "dollar_volume": 1086512355.9803908,
-      "price_change": 0.19702603294060578
+      "dollar_volume": 1084203526.5979674,
+      "price_change": 0.25505293184340966
     },
     {
       "symbol": "HOG",
@@ -1662,8 +1689,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": -0.192,
       "earn_growth": -0.871,
-      "dollar_volume": 3177039156.96934,
-      "price_change": 0.16041210138069698
+      "dollar_volume": 3215214833.7626824,
+      "price_change": 0.19347581266239416
     },
     {
       "symbol": "SMP",
@@ -1671,8 +1698,8 @@
       "sector": "Consumer Cyclical",
       "rev_growth": 0.018,
       "earn_growth": 0,
-      "dollar_volume": 270642720.91328573,
-      "price_change": 0.1099847753943372
+      "dollar_volume": 269304150.2470529,
+      "price_change": 0.1247130444815377
     },
     {
       "symbol": "EPAC",
@@ -1680,36 +1707,9 @@
       "sector": "Industrials",
       "rev_growth": 0.109,
       "earn_growth": -0.084,
-      "dollar_volume": 759276249.5216813,
-      "price_change": -0.008641666635899133
-    },
-    {
-      "symbol": "OSW",
-      "name": "OneSpaWorld Holdings Limited",
-      "sector": "Consumer Cyclical",
-      "rev_growth": 0.07,
-      "earn_growth": 0.211,
-      "dollar_volume": 1119736127.240239,
-      "price_change": 0.4760398519836756
-    },
-    {
-      "symbol": "PEB",
-      "name": "Pebblebrook Hotel Trust",
-      "sector": "Real Estate",
-      "rev_growth": 0.01,
-      "earn_growth": 0,
-      "dollar_volume": 2310552655.022333,
-      "price_change": 0.26984124821600186
-    },
-    {
-      "symbol": "DV",
-      "name": "DoubleVerify Holdings, Inc.",
-      "sector": "Communication Services",
-      "rev_growth": 0.09,
-      "earn_growth": 0.667,
-      "dollar_volume": 1835012145.7444794,
-      "price_change": -8.402416827250587e-09
+      "dollar_volume": 765360872.5483549,
+      "price_change": 0.034056619771461405
     }
   ],
-  "last_updated": "2026-12-08 21:16:20 UTC"
+  "last_updated": "2026-12-09 21:16:59 UTC"
 }

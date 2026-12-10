@@ -1,108 +1,78 @@
 {
   "regime": "risk_on",
-  "updated_at": "2026-12-09T21:16:44.485122+00:00",
+  "updated_at": "2026-12-10T21:15:56.326563+00:00",
   "top_inflows": [
     {
       "symbol": "TLT",
       "name": "Long Treasury Bonds",
-      "as_of": "2026-12-09",
-      "price_change_pct": 0.0023491895135817472,
-      "dollar_volume": 3024111197.9642534,
-      "relative_flow_score": 7104210.314162759,
-      "direction": "inflow",
-      "rank": 13
-    },
-    {
-      "symbol": "EWY",
-      "name": "South Korea",
-      "as_of": "2026-12-09",
-      "price_change_pct": 0.08392016488877682,
-      "dollar_volume": 2216600605.8749337,
-      "relative_flow_score": 186017488.33758703,
-      "direction": "inflow",
-      "rank": 5
-    },
-    {
-      "symbol": "XLP",
-      "name": "Consumer Staples",
-      "as_of": "2026-12-09",
-      "price_change_pct": 0.003954746953522294,
-      "dollar_volume": 1760358242.4843636,
-      "relative_flow_score": 6961771.396572897,
+      "as_of": "2026-12-10",
+      "price_change_pct": 0.007785527645430387,
+      "dollar_volume": 3120141625.290441,
+      "relative_flow_score": 24291948.881356828,
       "direction": "inflow",
       "rank": 14
     },
     {
-      "symbol": "XLE",
-      "name": "Energy",
-      "as_of": "2026-12-09",
-      "price_change_pct": 0.009805507463892827,
-      "dollar_volume": 1740632344.0126762,
-      "relative_flow_score": 17067783.441109564,
-      "direction": "inflow",
-      "rank": 11
-    },
-    {
       "symbol": "UUP",
       "name": "US Dollar",
-      "as_of": "2026-12-09",
-      "price_change_pct": 0.02641511038903042,
-      "dollar_volume": 59061627.53822565,
-      "relative_flow_score": 1560119.4111780296,
+      "as_of": "2026-12-10",
+      "price_change_pct": 0.03134582842713665,
+      "dollar_volume": 64185388.6372818,
+      "relative_flow_score": 2011944.1797533217,
       "direction": "inflow",
-      "rank": 17
+      "rank": 20
     }
   ],
   "top_outflows": [
     {
       "symbol": "SPY",
       "name": "U.S. Large Cap",
-      "as_of": "2026-12-09",
-      "price_change_pct": -0.03356355809119935,
-      "dollar_volume": 41596480535.032715,
-      "relative_flow_score": -1396125890.8270135,
+      "as_of": "2026-12-10",
+      "price_change_pct": -0.07411062994633909,
+      "dollar_volume": 42547643536.23689,
+      "relative_flow_score": -3153232665.2027984,
       "direction": "outflow",
       "rank": 1
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq Growth",
-      "as_of": "2026-12-09",
-      "price_change_pct": -0.031225927765839778,
-      "dollar_volume": 35160195359.37394,
-      "relative_flow_score": -1097909720.5246255,
+      "as_of": "2026-12-10",
+      "price_change_pct": -0.08369308046035137,
+      "dollar_volume": 35491401332.33053,
+      "relative_flow_score": -2970384707.357361,
       "direction": "outflow",
       "rank": 2
     },
     {
       "symbol": "IWM",
       "name": "U.S. Small Cap",
-      "as_of": "2026-12-09",
-      "price_change_pct": -0.02886868619851219,
-      "dollar_volume": 6756983906.9947815,
-      "relative_flow_score": -195065248.05942923,
+      "as_of": "2026-12-10",
+      "price_change_pct": -0.06697513758998341,
+      "dollar_volume": 6942413373.282801,
+      "relative_flow_score": -464969090.88215643,
       "direction": "outflow",
       "rank": 4
     },
     {
       "symbol": "SMH",
       "name": "Semiconductors",
-      "as_of": "2026-12-09",
-      "price_change_pct": -0.09898061458942521,
-      "dollar_volume": 5161821745.102289,
-      "relative_flow_score": -510920288.73128396,
+      "as_of": "2026-12-10",
+      "price_change_pct": -0.18437352610888533,
+      "dollar_volume": 4976861291.759827,
+      "relative_flow_score": -917601465.3165811,
       "direction": "outflow",
       "rank": 3
     },
     {
       "symbol": "GLD",
       "name": "Gold",
-      "as_of": "2026-12-09",
-      "price_change_pct": -0.04507795797272587,
-      "dollar_volume": 3832097590.114293,
-      "relative_flow_score": -172743134.1145562,
+      "as_of": "2026-12-10",
+      "price_change_pct": -0.0740203132386882,
+      "dollar_volume": 3909212221.8492556,
+      "relative_flow_score": -289361113.17779016,
       "direction": "outflow",
-      "rank": 6
+      "rank": 5
     }
   ],
   "sankey": {
@@ -110,232 +80,256 @@
       {
         "source": "Global Liquidity",
         "target": "US Equities",
-        "value": 91128.50749734839
+        "value": 92412.37281284932
       },
       {
         "source": "US Equities",
         "target": "Broad Market",
-        "value": 41596.480535032715
+        "value": 42547.643536236894
       },
       {
         "source": "Broad Market",
-        "target": "SPY (-0.0%)",
-        "value": 41596.480535032715
+        "target": "SPY (-0.1%)",
+        "value": 42547.643536236894
       },
       {
         "source": "US Equities",
         "target": "Growth",
-        "value": 37613.22131021859
+        "value": 37945.4546115698
       },
       {
         "source": "Growth",
-        "target": "QQQ (-0.0%)",
-        "value": 35160.19535937394
+        "target": "QQQ (-0.1%)",
+        "value": 35491.401332330526
       },
       {
         "source": "US Equities",
         "target": "Semiconductors",
-        "value": 5161.821745102289
+        "value": 4976.861291759827
       },
       {
         "source": "Semiconductors",
-        "target": "SMH (-0.1%)",
-        "value": 5161.821745102289
+        "target": "SMH (-0.2%)",
+        "value": 4976.861291759827
       },
       {
         "source": "US Equities",
         "target": "Small Caps",
-        "value": 6756.983906994781
+        "value": 6942.4133732828
       },
       {
         "source": "Small Caps",
-        "target": "IWM (-0.0%)",
-        "value": 6756.983906994781
+        "target": "IWM (-0.1%)",
+        "value": 6942.4133732828
       },
       {
         "source": "Global Liquidity",
         "target": "Defensives",
-        "value": 9992.577066146945
+        "value": 10190.502201954736
       },
       {
         "source": "Defensives",
         "target": "Precious Metals",
-        "value": 3832.0975901142933
+        "value": 3909.2122218492555
       },
       {
         "source": "Precious Metals",
-        "target": "GLD (-0.0%)",
-        "value": 3832.0975901142933
+        "target": "GLD (-0.1%)",
+        "value": 3909.2122218492555
       },
       {
         "source": "Growth",
-        "target": "XLK (-0.0%)",
-        "value": 2453.025950844658
+        "target": "XLK (-0.1%)",
+        "value": 2454.0532792392755
       },
       {
         "source": "Global Liquidity",
         "target": "Cyclicals",
-        "value": 7148.858192773749
+        "value": 7313.557750779572
       },
       {
         "source": "Cyclicals",
         "target": "Financials",
-        "value": 2203.647632132324
+        "value": 2267.5148431676644
       },
       {
         "source": "Financials",
-        "target": "XLF (-0.0%)",
-        "value": 2203.647632132324
+        "target": "XLF (-0.1%)",
+        "value": 2267.5148431676644
       },
       {
         "source": "Defensives",
         "target": "Healthcare",
-        "value": 2194.3023251484283
+        "value": 2201.597265064632
       },
       {
         "source": "Healthcare",
         "target": "XLV (-0.0%)",
-        "value": 2194.3023251484283
-      },
-      {
-        "source": "Cyclicals",
-        "target": "Energy",
-        "value": 1740.6323440126762
-      },
-      {
-        "source": "Energy",
-        "target": "XLE (+0.0%)",
-        "value": 1740.6323440126762
-      },
-      {
-        "source": "Defensives",
-        "target": "Treasuries",
-        "value": 3024.1111979642533
-      },
-      {
-        "source": "Treasuries",
-        "target": "TLT (+0.0%)",
-        "value": 3024.1111979642533
-      },
-      {
-        "source": "Cyclicals",
-        "target": "Consumer Staples",
-        "value": 1760.3582424843635
-      },
-      {
-        "source": "Consumer Staples",
-        "target": "XLP (+0.0%)",
-        "value": 1760.3582424843635
+        "value": 2201.597265064632
       },
       {
         "source": "Cyclicals",
         "target": "Industrials",
-        "value": 1444.2199741443856
+        "value": 1500.0219881724433
       },
       {
         "source": "Industrials",
         "target": "XLI (-0.0%)",
-        "value": 1444.2199741443856
+        "value": 1500.0219881724433
+      },
+      {
+        "source": "Cyclicals",
+        "target": "Energy",
+        "value": 1757.5837568178094
+      },
+      {
+        "source": "Energy",
+        "target": "XLE (-0.0%)",
+        "value": 1757.5837568178094
+      },
+      {
+        "source": "Cyclicals",
+        "target": "Consumer Staples",
+        "value": 1788.4371626216553
+      },
+      {
+        "source": "Consumer Staples",
+        "target": "XLP (-0.0%)",
+        "value": 1788.4371626216553
+      },
+      {
+        "source": "Defensives",
+        "target": "Treasuries",
+        "value": 3120.141625290441
+      },
+      {
+        "source": "Treasuries",
+        "target": "TLT (+0.0%)",
+        "value": 3120.141625290441
       },
       {
         "source": "Defensives",
         "target": "Utilities",
-        "value": 942.06595291997
+        "value": 959.5510897504072
       },
       {
         "source": "Utilities",
         "target": "XLU (-0.0%)",
-        "value": 942.06595291997
+        "value": 959.5510897504072
       }
     ]
   },
   "earnings_radar": [
     {
-      "Date": "2026-12-09",
-      "Symbol": "AVGO",
-      "Company": "Broadcom Inc.",
-      "Domain": "broadcom.com",
+      "Date": "2026-12-10",
+      "Symbol": "COST",
+      "Company": "Costco Wholesale Corporation",
+      "Domain": "costco.com",
       "Timing": "After Close",
-      "Price": "316.37",
-      "RevGrowth": "0.855",
-      "EarnGrowth": "2.153",
-      "Signal": "Strong Buy",
-      "EPS_Estimate": "",
-      "RevenueEstimate": "",
-      "Source": "yahoo"
-    },
-    {
-      "Date": "2026-12-09",
-      "Symbol": "ADBE",
-      "Company": "Adobe Inc.",
-      "Domain": "adobe.com",
-      "Timing": "After Close",
-      "Price": "208.1",
-      "RevGrowth": "0.129",
-      "EarnGrowth": "0.105",
+      "Price": "1066.32",
+      "RevGrowth": "0.111",
+      "EarnGrowth": "0.15",
       "Signal": "Buy",
       "EPS_Estimate": "",
       "RevenueEstimate": "",
       "Source": "yahoo"
     },
     {
-      "Date": "2026-12-09",
-      "Symbol": "CHWY",
-      "Company": "Chewy, Inc.",
-      "Domain": "chewy.com",
+      "Date": "2026-12-10",
+      "Symbol": "CIEN",
+      "Company": "Ciena Corporation",
+      "Domain": "ciena.com",
       "Timing": "Before Open",
-      "Price": "26.38",
-      "RevGrowth": "0.073",
-      "EarnGrowth": "0.415",
+      "Price": "233.57",
+      "RevGrowth": "0.37",
+      "EarnGrowth": "4.229",
+      "Signal": "Strong Buy",
+      "EPS_Estimate": "",
+      "RevenueEstimate": "",
+      "Source": "yahoo"
+    },
+    {
+      "Date": "2026-12-10",
+      "Symbol": "PL",
+      "Company": "Planet Labs PBC",
+      "Domain": "planet.com",
+      "Timing": "After Close",
+      "Price": "12.36",
+      "RevGrowth": "0.581",
+      "EarnGrowth": "0.0",
       "Signal": "Buy",
       "EPS_Estimate": "",
       "RevenueEstimate": "",
       "Source": "yahoo"
     },
     {
-      "Date": "2026-12-09",
-      "Symbol": "CPB",
-      "Company": "The Campbell's Company",
-      "Domain": "thecampbellscompany.com",
+      "Date": "2026-12-10",
+      "Symbol": "BIRK",
+      "Company": "Birkenstock Holding plc",
+      "Domain": "birkenstock-holding.com",
       "Timing": "Before Open",
-      "Price": "21.83",
-      "RevGrowth": "-0.079",
-      "EarnGrowth": "0.0",
+      "Price": "25.01",
+      "RevGrowth": "0.133",
+      "EarnGrowth": "-0.13",
+      "Signal": "Buy",
+      "EPS_Estimate": "",
+      "RevenueEstimate": "",
+      "Source": "yahoo"
+    },
+    {
+      "Date": "2026-12-10",
+      "Symbol": "FIZZ",
+      "Company": "National Beverage Corp.",
+      "Domain": "nationalbeverage.com",
+      "Timing": "After Close",
+      "Price": "39.61",
+      "RevGrowth": "0.0",
+      "EarnGrowth": "-0.161",
       "Signal": "Neutral",
       "EPS_Estimate": "",
       "RevenueEstimate": "",
       "Source": "yahoo"
     },
     {
-      "Date": "2026-12-09",
-      "Symbol": "MTN",
-      "Company": "Vail Resorts, Inc.",
-      "Domain": "vailresorts.com",
-      "Timing": "After Close",
-      "Price": "137.02",
-      "RevGrowth": "0.025",
+      "Date": "2026-12-10",
+      "Symbol": "UEC",
+      "Company": "Uranium Energy Corp.",
+      "Domain": "uraniumenergy.com",
+      "Timing": "Before Open",
+      "Price": "5.05",
+      "RevGrowth": "0.0",
       "EarnGrowth": "0.0",
       "Signal": "Neutral",
-      "EPS_Estimate": "",
-      "RevenueEstimate": "",
-      "Source": "yahoo"
-    },
-    {
-      "Date": "2026-12-09",
-      "Symbol": "KEN",
-      "Company": "Kenon Holdings Ltd.",
-      "Domain": "kenon-holdings.com",
-      "Timing": "After Close",
-      "Price": "63.11",
-      "RevGrowth": "0.934",
-      "EarnGrowth": "8.031",
-      "Signal": "Strong Buy",
       "EPS_Estimate": "",
       "RevenueEstimate": "",
       "Source": "yahoo"
     }
   ],
   "discovery_radar": [
+    {
+      "symbol": "POOL",
+      "source": null,
+      "as_of": "2026-12-10",
+      "close": 215.0,
+      "previous_close": null,
+      "daily_return_pct": null,
+      "ema20": 213.70241750363152,
+      "ema50": 202.10099780099281,
+      "avg20_volume": 572801.9,
+      "latest_volume": 1774938.0
+    },
+    {
+      "symbol": "BAH",
+      "source": null,
+      "as_of": "2026-12-10",
+      "close": 109.76000213623047,
+      "previous_close": null,
+      "daily_return_pct": null,
+      "ema20": 94.71804547493714,
+      "ema50": 87.12411504848853,
+      "avg20_volume": 2256451.35,
+      "latest_volume": 3769427.0
+    },
     {
       "symbol": "QNST",
       "source": null,
@@ -791,41 +785,17 @@
       "ema50": 27.542602500147776,
       "avg20_volume": 2306808.45,
       "latest_volume": 4635169.0
-    },
-    {
-      "symbol": "SMP",
-      "source": null,
-      "as_of": "2026-11-02",
-      "close": 45.650001525878906,
-      "previous_close": null,
-      "daily_return_pct": null,
-      "ema20": 38.61026118684925,
-      "ema50": 38.152197182641245,
-      "avg20_volume": 135257.35,
-      "latest_volume": 296347.0
-    },
-    {
-      "symbol": "EPAC",
-      "source": null,
-      "as_of": "2026-11-02",
-      "close": 43.45000076293945,
-      "previous_close": null,
-      "daily_return_pct": null,
-      "ema20": 36.95193696508569,
-      "ema50": 36.323223186317804,
-      "avg20_volume": 465100.35,
-      "latest_volume": 712307.0
     }
   ],
   "regime_metrics": {
-    "breadth_ratio": 1.0140505490262208,
-    "risk_ratio": 1.005064622148007,
+    "breadth_ratio": 1.0144341481733403,
+    "risk_ratio": 0.9764305826689874,
     "growth_defensive_ratio": 1.0,
-    "vix_term_structure": 0.9367031216940592
+    "vix_term_structure": 1.0174351325939874
   },
   "sentiment": {
-    "fear_score": 0.05,
-    "bullish_score": 0.05,
+    "fear_score": 0.04807692307692308,
+    "bullish_score": 0.08653846153846154,
     "events": {
       "war": false,
       "policy_shock": false,
@@ -848,28 +818,25 @@
         "confidence": 0.11,
         "articles": 1,
         "top_headlines": [
-          "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China"
+          "Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China"
         ]
       },
       "XLE": {
         "symbol": "XLE",
         "name": "Energy",
         "score": 0.0,
-        "confidence": 0.11,
-        "articles": 1,
-        "top_headlines": [
-          "How Russia\u2019s Oil Outpost in India Is Sending Fuel Back Home"
-        ]
+        "confidence": 0.0,
+        "articles": 0,
+        "top_headlines": []
       },
       "XLF": {
         "symbol": "XLF",
         "name": "Financials",
         "score": 0.0,
-        "confidence": 0.13,
-        "articles": 2,
+        "confidence": 0.11,
+        "articles": 1,
         "top_headlines": [
-          "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-          "What a Fed rate increase means for credit cards, mortgages and more."
+          "Divided Fed Finalizes Looser Capital Rules for Banks"
         ]
       },
       "XLV": {
@@ -884,11 +851,9 @@
         "symbol": "XLI",
         "name": "Industrials",
         "score": 0.0,
-        "confidence": 0.11,
-        "articles": 1,
-        "top_headlines": [
-          "Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts"
-        ]
+        "confidence": 0.0,
+        "articles": 0,
+        "top_headlines": []
       },
       "XLY": {
         "symbol": "XLY",
@@ -919,10 +884,11 @@
   "narrative": {
     "state": "ai_unwind",
     "ai_risk_headlines": [],
-    "ai_unwind_score": 0.825,
+    "ai_unwind_score": 1.0,
     "geopolitical_score": 0.0,
     "reasons": [
       "AI/semiconductor assets showing outflows: QQQ, SMH, XLK.",
+      "Korea proxy EWY is under acute daily pressure (-5.3%, bar dated 2026-12-10).",
       "Semiconductor proxy is below its 20-day trend.",
       "Nasdaq/growth proxy is below its 20-day trend."
     ],
@@ -934,16 +900,15 @@
     ],
     "forecast": {
       "next_day_rebound_probability": 0.05,
-      "next_week_rebound_probability": 0.14,
-      "next_month_base_probability": 0.35,
+      "next_week_rebound_probability": 0.05,
+      "next_month_base_probability": 0.25,
       "next_day_rebound_estimate": 0.05,
-      "next_week_rebound_estimate": 0.14,
-      "next_month_base_estimate": 0.35,
+      "next_week_rebound_estimate": 0.05,
+      "next_month_base_estimate": 0.25,
       "calibrated": false,
-      "rebound_score": 1,
+      "rebound_score": 0,
       "buy_zone": "avoid",
       "reasons": [
-        "QQQ is stabilizing versus SPY.",
         "Semiconductor outflows are still active."
       ],
       "interpretation": "Do not add. Forced selling/crowded-trade unwind still dominates."

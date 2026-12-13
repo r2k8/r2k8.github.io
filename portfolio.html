@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Launch Map | Rama S.</title>
-    <meta name="description" content="Interactive map of the 25 countries where Rama S. launched Microsoft 365 products, from the China sovereign cloud to Teams Go-Local.">
+    <meta name="description" content="Interactive map of the 25 countries where Rama S. launched Microsoft 365 products, from the China and Germany sovereign clouds to Teams Go-Local.">
     <link rel="canonical" href="https://r2k8.com/portfolio.html">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://r2k8.com/portfolio.html">
@@ -271,6 +271,7 @@
     // To add a country: one line here. type is 'golocal' or 'sovereign'.
     var DATA = [
         { name: 'China', year: 2015, type: 'sovereign', product: 'Office 365: Exchange Online and Exchange Online Protection', note: 'Sovereign cloud operated by 21Vianet.', at: [104, 35] },
+        { name: 'Germany', year: 2017, type: 'sovereign', gdpr: true, also: 'golocal', alsoYear: 2019, product: 'Office 365 Germany: Exchange Online and Skype for Business', note: 'Sovereign cloud with T-Systems as data trustee. Available from January 2017. Teams Go-Local followed in 2019.', at: [10.4, 51] },
         { name: 'United Kingdom', year: 2017, type: 'golocal', product: 'Microsoft Teams', at: [-1.5, 53] },
         { name: 'India', year: 2018, type: 'golocal', product: 'Microsoft Teams', at: [79, 22] },
         { name: 'Canada', year: 2018, type: 'golocal', product: 'Microsoft Teams', at: [-100, 57] },
@@ -281,7 +282,6 @@
         { name: 'South Africa', year: 2019, type: 'golocal', product: 'Microsoft Teams', at: [24, -29] },
         { name: 'United Arab Emirates', year: 2019, type: 'golocal', product: 'Microsoft Teams', at: [54, 24] },
         { name: 'Switzerland', year: 2019, type: 'golocal', gdpr: true, product: 'Microsoft Teams', at: [8.2, 46.8] },
-        { name: 'Germany', year: 2019, type: 'golocal', gdpr: true, product: 'Microsoft Teams', note: 'Earlier: Exchange Online Protection and Skype for Business in the Germany sovereign cloud.', at: [10.4, 51] },
         { name: 'Norway', year: 2020, type: 'golocal', gdpr: true, product: 'Microsoft Teams', at: [9, 61] },
         { name: 'Singapore', year: 2020, type: 'golocal', product: 'Microsoft Teams', at: [103.8, 1.35] },
         { name: 'Brazil', year: 2020, type: 'golocal', product: 'Microsoft Teams', at: [-52, -10] },
@@ -302,7 +302,7 @@
     var TYPE = { golocal: 'Teams Go-Local', sovereign: 'Sovereign cloud' };
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    function on(d) { return d.year <= state.year && (state.filter === 'all' || d.type === state.filter); }
+    function on(d) { if (state.filter !== 'all' && d.also === state.filter) return d.alsoYear <= state.year; return d.year <= state.year && (state.filter === 'all' || d.type === state.filter); }
     function esc(s) { var e = document.createElement('i'); e.textContent = s; return e.innerHTML; }
 
     // ---- list and detail (work without the map) ----

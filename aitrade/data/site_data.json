@@ -1,34 +1,44 @@
 {
   "regime": "risk_on",
-  "updated_at": "2026-12-11T21:16:06.383831+00:00",
+  "updated_at": "2026-12-14T21:16:03.428431+00:00",
   "top_inflows": [
     {
       "symbol": "TLT",
       "name": "Long Treasury Bonds",
-      "as_of": "2026-12-11",
-      "price_change_pct": 0.02584041052496588,
-      "dollar_volume": 3101134587.803157,
-      "relative_flow_score": 80134590.84200442,
+      "as_of": "2026-12-14",
+      "price_change_pct": 0.03728897942668049,
+      "dollar_volume": 3121321737.7670317,
+      "relative_flow_score": 116390902.06364544,
       "direction": "inflow",
-      "rank": 10
+      "rank": 9
     },
     {
       "symbol": "LQD",
       "name": "Investment Grade Corporate",
-      "as_of": "2026-12-11",
-      "price_change_pct": 0.007180959164046414,
-      "dollar_volume": 2737309513.610157,
-      "relative_flow_score": 19656507.83659029,
+      "as_of": "2026-12-14",
+      "price_change_pct": 0.011673121718080225,
+      "dollar_volume": 2772779496.15775,
+      "relative_flow_score": 32366992.55604658,
       "direction": "inflow",
-      "rank": 16
+      "rank": 14
+    },
+    {
+      "symbol": "EWY",
+      "name": "South Korea",
+      "as_of": "2026-12-14",
+      "price_change_pct": 0.02138409449788528,
+      "dollar_volume": 2179003890.7305117,
+      "relative_flow_score": 46596025.11064096,
+      "direction": "inflow",
+      "rank": 12
     },
     {
       "symbol": "UUP",
       "name": "US Dollar",
-      "as_of": "2026-12-11",
-      "price_change_pct": 0.02549286193253056,
-      "dollar_volume": 66207136.503009036,
-      "relative_flow_score": 1687809.3898194134,
+      "as_of": "2026-12-14",
+      "price_change_pct": 0.025033822208649102,
+      "dollar_volume": 67748490.59761886,
+      "relative_flow_score": 1696003.668525126,
       "direction": "inflow",
       "rank": 20
     }
@@ -37,52 +47,52 @@
     {
       "symbol": "SPY",
       "name": "U.S. Large Cap",
-      "as_of": "2026-12-11",
-      "price_change_pct": -0.06845680661467865,
-      "dollar_volume": 43383255024.57152,
-      "relative_flow_score": -2969879099.532378,
+      "as_of": "2026-12-14",
+      "price_change_pct": -0.057463367565096124,
+      "dollar_volume": 43686147822.65631,
+      "relative_flow_score": -2510353169.8364234,
       "direction": "outflow",
       "rank": 1
     },
     {
       "symbol": "QQQ",
       "name": "Nasdaq Growth",
-      "as_of": "2026-12-11",
-      "price_change_pct": -0.0691689215862702,
-      "dollar_volume": 36002587977.26011,
-      "relative_flow_score": -2490260184.7018986,
+      "as_of": "2026-12-14",
+      "price_change_pct": -0.04525880197511334,
+      "dollar_volume": 35804220624.04688,
+      "relative_flow_score": -1620456131.0970068,
       "direction": "outflow",
       "rank": 2
     },
     {
       "symbol": "IWM",
       "name": "U.S. Small Cap",
-      "as_of": "2026-12-11",
-      "price_change_pct": -0.05455395168875841,
-      "dollar_volume": 7006851212.4692745,
-      "relative_flow_score": -382251422.5353671,
+      "as_of": "2026-12-14",
+      "price_change_pct": -0.044038942280922276,
+      "dollar_volume": 7158434222.608965,
+      "relative_flow_score": -315249871.5512549,
       "direction": "outflow",
       "rank": 4
     },
     {
       "symbol": "SMH",
       "name": "Semiconductors",
-      "as_of": "2026-12-11",
-      "price_change_pct": -0.14888487945973553,
-      "dollar_volume": 4977677143.75992,
-      "relative_flow_score": -741100861.5381763,
+      "as_of": "2026-12-14",
+      "price_change_pct": -0.10179690330156065,
+      "dollar_volume": 4902885952.586212,
+      "relative_flow_score": -499098607.2139987,
       "direction": "outflow",
       "rank": 3
     },
     {
       "symbol": "GLD",
       "name": "Gold",
-      "as_of": "2026-12-11",
-      "price_change_pct": -0.039730636314136446,
-      "dollar_volume": 3796304192.7905273,
-      "relative_flow_score": -150829581.22159177,
+      "as_of": "2026-12-14",
+      "price_change_pct": -0.04978326492177563,
+      "dollar_volume": 3698531673.66803,
+      "relative_flow_score": -184124982.13179374,
       "direction": "outflow",
-      "rank": 8
+      "rank": 5
     }
   ],
   "sankey": {
@@ -90,147 +100,202 @@
       {
         "source": "Global Liquidity",
         "target": "US Equities",
-        "value": 93844.02472626542
+        "value": 94022.32255104893
       },
       {
         "source": "US Equities",
         "target": "Broad Market",
-        "value": 43383.25502457152
+        "value": 43686.14782265631
       },
       {
         "source": "Broad Market",
         "target": "SPY (-0.1%)",
-        "value": 43383.25502457152
+        "value": 43686.14782265631
       },
       {
         "source": "US Equities",
         "target": "Growth",
-        "value": 38476.24134546469
+        "value": 38274.85455319745
       },
       {
         "source": "Growth",
-        "target": "QQQ (-0.1%)",
-        "value": 36002.58797726011
+        "target": "QQQ (-0.0%)",
+        "value": 35804.22062404688
       },
       {
         "source": "US Equities",
         "target": "Semiconductors",
-        "value": 4977.67714375992
+        "value": 4902.885952586212
       },
       {
         "source": "Semiconductors",
         "target": "SMH (-0.1%)",
-        "value": 4977.67714375992
+        "value": 4902.885952586212
       },
       {
         "source": "US Equities",
         "target": "Small Caps",
-        "value": 7006.851212469274
+        "value": 7158.434222608965
       },
       {
         "source": "Small Caps",
-        "target": "IWM (-0.1%)",
-        "value": 7006.851212469274
-      },
-      {
-        "source": "Growth",
-        "target": "XLK (-0.1%)",
-        "value": 2473.6533682045806
-      },
-      {
-        "source": "Global Liquidity",
-        "target": "Cyclicals",
-        "value": 7466.716250300643
-      },
-      {
-        "source": "Cyclicals",
-        "target": "Energy",
-        "value": 1850.8844953537312
-      },
-      {
-        "source": "Energy",
-        "target": "XLE (-0.1%)",
-        "value": 1850.8844953537312
-      },
-      {
-        "source": "Cyclicals",
-        "target": "Financials",
-        "value": 2315.0530965699404
-      },
-      {
-        "source": "Financials",
-        "target": "XLF (-0.1%)",
-        "value": 2315.0530965699404
+        "target": "IWM (-0.0%)",
+        "value": 7158.434222608965
       },
       {
         "source": "Global Liquidity",
         "target": "Defensives",
-        "value": 10096.032504875164
+        "value": 10104.704527877027
       },
       {
         "source": "Defensives",
         "target": "Precious Metals",
-        "value": 3796.3041927905274
+        "value": 3698.5316736680297
       },
       {
         "source": "Precious Metals",
         "target": "GLD (-0.0%)",
-        "value": 3796.3041927905274
+        "value": 3698.5316736680297
       },
       {
-        "source": "Defensives",
-        "target": "Healthcare",
-        "value": 2219.241665985958
+        "source": "Global Liquidity",
+        "target": "Cyclicals",
+        "value": 7533.224378149063
       },
       {
-        "source": "Healthcare",
-        "target": "XLV (-0.0%)",
-        "value": 2219.241665985958
+        "source": "Cyclicals",
+        "target": "Financials",
+        "value": 2354.4091435777314
+      },
+      {
+        "source": "Financials",
+        "target": "XLF (-0.1%)",
+        "value": 2354.4091435777314
+      },
+      {
+        "source": "Growth",
+        "target": "XLK (-0.1%)",
+        "value": 2470.6339291505737
+      },
+      {
+        "source": "Cyclicals",
+        "target": "Energy",
+        "value": 1896.1736404477028
+      },
+      {
+        "source": "Energy",
+        "target": "XLE (-0.1%)",
+        "value": 1896.1736404477028
       },
       {
         "source": "Defensives",
         "target": "Treasuries",
-        "value": 3101.134587803157
+        "value": 3121.3217377670317
       },
       {
         "source": "Treasuries",
         "target": "TLT (+0.0%)",
-        "value": 3101.134587803157
-      },
-      {
-        "source": "Cyclicals",
-        "target": "Industrials",
-        "value": 1507.6913848418776
-      },
-      {
-        "source": "Industrials",
-        "target": "XLI (-0.0%)",
-        "value": 1507.6913848418776
+        "value": 3121.3217377670317
       },
       {
         "source": "Defensives",
-        "target": "Utilities",
-        "value": 979.3520582955205
+        "target": "Healthcare",
+        "value": 2277.1397028088654
       },
       {
-        "source": "Utilities",
-        "target": "XLU (-0.0%)",
-        "value": 979.3520582955205
+        "source": "Healthcare",
+        "target": "XLV (-0.1%)",
+        "value": 2277.1397028088654
       },
       {
         "source": "Cyclicals",
         "target": "Consumer Staples",
-        "value": 1793.0872735350938
+        "value": 1766.932678758126
       },
       {
         "source": "Consumer Staples",
         "target": "XLP (-0.0%)",
-        "value": 1793.0872735350938
+        "value": 1766.932678758126
+      },
+      {
+        "source": "Defensives",
+        "target": "Utilities",
+        "value": 1007.7114136331005
+      },
+      {
+        "source": "Utilities",
+        "target": "XLU (-0.0%)",
+        "value": 1007.7114136331005
+      },
+      {
+        "source": "Cyclicals",
+        "target": "Industrials",
+        "value": 1515.708915365503
+      },
+      {
+        "source": "Industrials",
+        "target": "XLI (-0.0%)",
+        "value": 1515.708915365503
       }
     ]
   },
-  "earnings_radar": [],
+  "earnings_radar": [
+    {
+      "Date": "2026-12-17",
+      "Symbol": "MU",
+      "Company": "Micron Technology, Inc.",
+      "Domain": "micron.com",
+      "Timing": "After Close",
+      "Price": "739.65",
+      "RevGrowth": "3.793",
+      "EarnGrowth": "10.595",
+      "Signal": "Strong Buy",
+      "EPS_Estimate": "",
+      "RevenueEstimate": "",
+      "Source": "yahoo"
+    },
+    {
+      "Date": "2026-12-14",
+      "Symbol": "ORCL",
+      "Company": "Oracle Corporation",
+      "Domain": "oracle.com",
+      "Timing": "After Close",
+      "Price": "98.6",
+      "RevGrowth": "0.296",
+      "EarnGrowth": "0.545",
+      "Signal": "Strong Buy",
+      "EPS_Estimate": "",
+      "RevenueEstimate": "",
+      "Source": "yahoo"
+    },
+    {
+      "Date": "2026-12-17",
+      "Symbol": "NKE",
+      "Company": "Nike, Inc.",
+      "Domain": "nike.com",
+      "Timing": "After Close",
+      "Price": "34.52",
+      "RevGrowth": "-0.043",
+      "EarnGrowth": "-0.021",
+      "Signal": "Avoid",
+      "EPS_Estimate": "",
+      "RevenueEstimate": "",
+      "Source": "yahoo"
+    }
+  ],
   "discovery_radar": [
+    {
+      "symbol": "UFPT",
+      "source": null,
+      "as_of": "2026-12-14",
+      "close": 319.80999755859375,
+      "previous_close": null,
+      "daily_return_pct": null,
+      "ema20": 306.69877327075136,
+      "ema50": 300.63498454999007,
+      "avg20_volume": 83913.95,
+      "latest_volume": 130079.0
+    },
     {
       "symbol": "ENSG",
       "source": null,
@@ -698,32 +763,20 @@
       "ema50": 2.98588492627116,
       "avg20_volume": 5210909.95,
       "latest_volume": 9862499.0
-    },
-    {
-      "symbol": "SMPL",
-      "source": null,
-      "as_of": "2026-11-03",
-      "close": 12.470000267028809,
-      "previous_close": null,
-      "daily_return_pct": null,
-      "ema20": 10.89284399977053,
-      "ema50": 10.684241889322186,
-      "avg20_volume": 2410949.25,
-      "latest_volume": 3988085.0
     }
   ],
   "regime_metrics": {
-    "breadth_ratio": 1.009275549006648,
-    "risk_ratio": 1.0014452543155261,
+    "breadth_ratio": 1.0113940259429455,
+    "risk_ratio": 0.9916696937836859,
     "growth_defensive_ratio": 1.0,
-    "vix_term_structure": 0.9641694144990961
+    "vix_term_structure": 0.9897273712221252
   },
   "sentiment": {
-    "fear_score": 0.07968750000000001,
-    "bullish_score": 0.0484375,
+    "fear_score": 0.05,
+    "bullish_score": 0.05,
     "events": {
       "war": false,
-      "policy_shock": true,
+      "policy_shock": false,
       "banking_stress": false,
       "oil_shock": false
     },
@@ -732,32 +785,27 @@
         "symbol": "XLK",
         "name": "Technology",
         "score": 0.0,
-        "confidence": 0.0,
-        "articles": 0,
-        "top_headlines": []
+        "confidence": 0.11,
+        "articles": 1,
+        "top_headlines": [
+          "Microsoft Outage Affects Cloud Services, a Month After Major Disruption"
+        ]
       },
       "SMH": {
         "symbol": "SMH",
         "name": "Semiconductors",
         "score": 0.0,
-        "confidence": 0.15,
-        "articles": 3,
-        "top_headlines": [
-          "Can Jensen Huang survive as Nvidia CEO?",
-          "Nvidia\u2019s Bid to Allay Security Fears May Hit Its Customers",
-          "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return"
-        ]
+        "confidence": 0.0,
+        "articles": 0,
+        "top_headlines": []
       },
       "XLE": {
         "symbol": "XLE",
         "name": "Energy",
         "score": 0.0,
-        "confidence": 0.13,
-        "articles": 2,
-        "top_headlines": [
-          "Oil Prices Drop to Lowest Level in Months",
-          "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money"
-        ]
+        "confidence": 0.0,
+        "articles": 0,
+        "top_headlines": []
       },
       "XLF": {
         "symbol": "XLF",
@@ -803,11 +851,9 @@
         "symbol": "XLU",
         "name": "Utilities",
         "score": 0.0,
-        "confidence": 0.11,
-        "articles": 1,
-        "top_headlines": [
-          "Will this law lower your electricity bill?"
-        ]
+        "confidence": 0.0,
+        "articles": 0,
+        "top_headlines": []
       }
     }
   },
@@ -815,9 +861,8 @@
     "state": "ai_unwind",
     "ai_risk_headlines": [],
     "ai_unwind_score": 0.825,
-    "geopolitical_score": 0.5,
+    "geopolitical_score": 0.0,
     "reasons": [
-      "Layer 1 flags geopolitical or policy event risk; corroboration is required.",
       "AI/semiconductor assets showing outflows: QQQ, SMH, XLK.",
       "Semiconductor proxy is below its 20-day trend.",
       "Nasdaq/growth proxy is below its 20-day trend."
@@ -830,19 +875,22 @@
     ],
     "forecast": {
       "next_day_rebound_probability": 0.05,
-      "next_week_rebound_probability": 0.05,
-      "next_month_base_probability": 0.27,
+      "next_week_rebound_probability": 0.14,
+      "next_month_base_probability": 0.35,
       "next_day_rebound_estimate": 0.05,
-      "next_week_rebound_estimate": 0.05,
-      "next_month_base_estimate": 0.27,
+      "next_week_rebound_estimate": 0.14,
+      "next_month_base_estimate": 0.35,
       "calibrated": false,
-      "rebound_score": 0,
+      "rebound_score": 1,
       "buy_zone": "avoid",
       "reasons": [
+        "QQQ is stabilizing versus SPY.",
         "Semiconductor outflows are still active."
       ],
       "interpretation": "Do not add. Forced selling/crowded-trade unwind still dominates."
     }
   },
-  "warnings": []
+  "warnings": [
+    "News coverage incomplete: business RSS fallback lacks one current feed."
+  ]
 }

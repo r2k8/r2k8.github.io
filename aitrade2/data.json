@@ -4,83 +4,83 @@
   "children": [
     {
       "name": "Stocks",
-      "flow": 1.0,
+      "flow": 0.97,
       "children": [
         {
           "name": "U.S. Equities",
-          "flow": 0.98,
+          "flow": 0.97,
           "children": [
             {
               "name": "Technology",
-              "flow": -0.95,
+              "flow": -0.74,
               "children": [
                 {
                   "name": "AAPL",
-                  "flow": 0.8
+                  "flow": 0.51
                 },
                 {
                   "name": "MSFT",
-                  "flow": 1.36
+                  "flow": 1.08
                 },
                 {
                   "name": "NVDA",
-                  "flow": -0.31
+                  "flow": 0.29
                 },
                 {
                   "name": "AVGO",
-                  "flow": 0.37
+                  "flow": 1.08
                 },
                 {
                   "name": "ORCL",
-                  "flow": -2.93
+                  "flow": -2.7
                 }
               ]
             },
             {
               "name": "Healthcare",
-              "flow": 2.04,
+              "flow": 1.85,
               "children": [
                 {
                   "name": "LLY",
-                  "flow": 2.73
-                },
-                {
-                  "name": "UNH",
-                  "flow": 1.58
-                },
-                {
-                  "name": "JNJ",
                   "flow": 2.42
                 },
                 {
+                  "name": "UNH",
+                  "flow": 1.86
+                },
+                {
+                  "name": "JNJ",
+                  "flow": 1.85
+                },
+                {
                   "name": "ABBV",
-                  "flow": 2.26
+                  "flow": 2.05
                 },
                 {
                   "name": "MRK",
-                  "flow": 1.65
+                  "flow": 1.57
                 }
               ]
             },
             {
               "name": "Energy",
-              "flow": 2.78,
+              "flow": 2.89,
               "children": [
                 {
                   "name": "XOM",
-                  "flow": 3.33
+                  "flow": 3.53
                 },
                 {
                   "name": "CVX",
-                  "flow": 4.08
+                  "flow": 4.37
                 },
                 {
                   "name": "COP",
-                  "flow": 3.59
+                  "flow": 3.97
                 },
                 {
                   "name": "SLB",
-                  "flow": 3.1
+                  "flow": 3.58
                 }
               ]
             }
@@ -88,53 +88,53 @@
         },
         {
           "name": "Asia",
-          "flow": -1.76,
+          "flow": -1.56,
           "children": [
             {
               "name": "TSM",
-              "flow": -3.34
+              "flow": -2.8
             },
             {
               "name": "TCEHY",
-              "flow": 0.52
+              "flow": 0.79
             },
             {
               "name": "BABA",
-              "flow": -1.56
+              "flow": -1.72
             },
             {
               "name": "HDB",
-              "flow": -1.82
+              "flow": -1.68
             },
             {
               "name": "SONY",
-              "flow": 0.77
+              "flow": 0.61
             }
           ]
         },
         {
           "name": "Europe",
-          "flow": 1.98,
+          "flow": 2.01,
           "children": [
             {
               "name": "NVO",
-              "flow": 6.17
+              "flow": 6.32
             },
             {
               "name": "ASML",
-              "flow": -1.45
+              "flow": -0.46
             },
             {
               "name": "MC.PA",
-              "flow": 1.54
+              "flow": 0.92
             },
             {
               "name": "OR.PA",
-              "flow": 1.25
+              "flow": 1.16
             },
             {
               "name": "SAP",
-              "flow": 1.87
+              "flow": 1.81
             }
           ]
         }
@@ -142,11 +142,11 @@
     },
     {
       "name": "Bonds",
-      "flow": 0.04,
+      "flow": 0.01,
       "children": [
         {
           "name": "TLT",
-          "flow": -0.38
+          "flow": -0.39
         },
         {
           "name": "LQD",
@@ -154,49 +154,49 @@
         },
         {
           "name": "HYG",
-          "flow": 0.2
+          "flow": 0.17
         },
         {
           "name": "BND",
-          "flow": 0.02
+          "flow": 0.01
         }
       ]
     },
     {
       "name": "Crypto",
-      "flow": 8.57,
+      "flow": 8.9,
       "children": [
         {
           "name": "Bitcoin",
-          "flow": 8.57,
+          "flow": 8.9,
           "children": [
             {
               "name": "BTC-USD",
-              "flow": -1.43
+              "flow": -1.78
             }
           ]
         },
         {
           "name": "Ethereum",
-          "flow": 5.13,
+          "flow": 5.78,
           "children": [
             {
               "name": "ETH-USD",
-              "flow": -0.98
+              "flow": -0.87
             }
           ]
         },
         {
           "name": "Alt-coins",
-          "flow": 2.8,
+          "flow": 3.21,
           "children": [
             {
               "name": "SOL-USD",
-              "flow": -3.55
+              "flow": -2.06
             },
             {
               "name": "XRP-USD",
-              "flow": -6.22
+              "flow": -6.1
             }
           ]
         }
@@ -204,7 +204,7 @@
     },
     {
       "name": "Gold",
-      "flow": -0.79,
+      "flow": -0.69,
       "children": [
         {
           "name": "NEM",
@@ -212,14 +212,14 @@
         },
         {
           "name": "GOLD",
-          "flow": 1.19
+          "flow": 1.17
         },
         {
           "name": "AEM",
-          "flow": 0.97
+          "flow": 1.05
         }
       ]
     }
   ],
-  "last_updated": "2026-12-28T19:29:42.924630"
+  "last_updated": "2026-12-29T02:38:23.587788"
 }

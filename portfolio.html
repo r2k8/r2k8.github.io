@@ -45,6 +45,8 @@
         .nav-in { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
         .logo { font: 800 22px/1 var(--display); letter-spacing: -.02em; }
         .logo span { color: var(--brand); }
+        .logo { position: relative; margin-right: 26px; }
+        .logo small { position: absolute; left: calc(100% + 2px); top: 0; font: 700 11px/1 var(--display); letter-spacing: 0; color: #9fb8a8; }
         .links { display: flex; gap: 6px; }
         .links a { padding: 8px 13px; border-radius: 999px; color: var(--muted); font-size: 14px; font-weight: 500; transition: color .2s, background .2s; }
         .links a:hover { color: var(--text); background: rgba(255,255,255,.06); }
@@ -180,7 +182,7 @@
 
 <header class="nav">
     <div class="wrap nav-in">
-        <a class="logo" href="index.html" aria-label="r2k8 home">r2<span>|</span>k8</a>
+        <a class="logo" href="index.html" aria-label="r2k8 home">r2<span>|</span>k8<small>.com</small></a>
         <nav class="links" aria-label="Main">
             <a href="index.html#work">Work</a>
             <a href="about.html">Experience</a>

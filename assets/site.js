@@ -4,7 +4,7 @@ const R=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...docume
 const S=$$('[data-scene]'),ids=S.map(s=>s.id),names=S.map(s=>s.dataset.scene),next=$('.next'),label=$('.next span');const end=next.dataset.end?next.dataset.end.split('|'):['','Back to start'];let at=-1,busy=0;
 function show(i,how){i=(i+S.length)%S.length;if(i===at)return;const first=at<0;at=i;busy=performance.now()+850;R.dataset.at=ids[i];R.dataset.pos=S[i].dataset.pos||'none';const prop=S[i].dataset.prop||'';R.dataset.prop=prop;dispatchEvent(new CustomEvent('prop',{detail:prop}));
  S.forEach((s,k)=>{s.classList.toggle('on',k===i);s.inert=k!==i});S[i].scrollTop=0;if(!first)S[i].focus({preventScroll:true});
- $$('nav a[href^="#"],.menu a[href^="#"],.tabs a').forEach(a=>a.getAttribute('href')==='#'+ids[i]?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $$('nav a[href^="#"],.menu a[href^="#"],.tabs a').forEach(a=>a.getAttribute('href')==='#'+(ids[i]==='ai'?'projects':ids[i])?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  const n=(i+1)%S.length;label.textContent=n?names[n]:end[1];if(how==='push')history.pushState(null,'','#'+ids[i]);else if(how)history.replaceState(null,'','#'+ids[i]);
  const f=fit(S[i]),look=f?f.look:[{left:.75,right:-.75}[R.dataset.pos]||0,.05,1];setTimeout(()=>dispatchEvent(new CustomEvent('look',{detail:look})),500);R.dispatchEvent(new CustomEvent('scene',{detail:ids[i]}))}
 // the face stays on every screen, and the words make room for it: each line stops or starts where the head is
@@ -12,17 +12,20 @@ const HEAD=[[.1,.47,.53],[.13,.392,.61],[.17,.347,.655],[.2,.322,.68],[.24,.306,
 const WEAR={cap:[[.045,.4,.6],[.07,.33,.67],[.12,.28,.72],[.2,.262,.738],[.36,.255,.748]],'cap-one':[[.045,.4,.6],[.07,.33,.67],[.12,.28,.72],[.2,.262,.738],[.36,.255,.748]],headset:[[.065,.36,.64],[.12,.3,.7],[.2,.25,.75],[.3,.215,.79],[.5,.215,.79],[.6,.27,.73]]};
 const at2=(t,v)=>{if(v<t[0][0]||v>t[t.length-1][0])return null;let i=1;while(t[i][0]<v)i++;const[a,l,r]=t[i-1],[b,m,q]=t[i],k=(v-a)/(b-a||1);return[l+(m-l)*k,r+(q-r)*k]};
 const ROW='.hl,.badges,.brandh,.tabs,.marks,.cta,.apps>*,.foot,.go>.btn,.fam>.btn,.more,.set h3',RULE='.pts li,.fam,.case,.four>div,.set,.marks';
-function shape(s,g){const w=innerWidth,wear=WEAR[s.dataset.prop];return(y0,y1)=>{let l=1e9,r=-1e9;for(let y=y0;y<=y1;y+=4){const v=((y-g.T-g.ty)/g.S0-.8)/g.z+.8;for(const e of[at2(HEAD,v),wear&&at2(wear,v)])if(e){l=Math.min(l,e[0]);r=Math.max(r,e[1])}}return r<0?null:[w/2+g.tx+(l-.5)*g.S0*g.z,w/2+g.tx+(r-.5)*g.S0*g.z]}}
+function shape(s,g){const w=innerWidth,wear=WEAR[s.dataset.prop],L=[],R0=[];let l=1e9,r=-1e9;const Y=v=>g.T+g.ty+g.S0*(.8+(v-.8)*g.z),X=u=>w/2+g.tx+(u-.5)*g.S0*g.z,y0=Math.floor(Y(wear?.045:.1)),n=Math.ceil(innerHeight-y0);
+ for(let i=0;i<=n;i++){const v=((y0+i-g.T-g.ty)/g.S0-.8)/g.z+.8;for(const e of[at2(HEAD,v),wear&&at2(wear,v)])if(e){l=Math.min(l,e[0]);r=Math.max(r,e[1])}L.push(l);R0.push(r)}
+ const k=Math.round(18*g.z),sm=(a,i)=>{let t=0,c=0;for(let q=i-k;q<=i+k;q+=3){const m=a[Math.max(0,Math.min(n,q+k))];if(Math.abs(m)<9){t+=m;c++}}return t/c};
+ return(a,b)=>{if(b<y0)return null;const i=Math.max(0,Math.min(n,Math.round(b-y0)));return[X(sm(L,i)),X(sm(R0,i))]}}
 function unhug(s){s.querySelectorAll('.hug').forEach(n=>n.remove());s.querySelectorAll('[data-hug]').forEach(n=>{n.style.marginLeft=n.style.marginRight='';n.style.removeProperty('--cl');n.style.removeProperty('--cr');delete n.dataset.hug})}
 function hug(s,g){unhug(s);let bad=false;const isRow=n=>n.matches(ROW)||getComputedStyle(n).display==='flex';const f=shape(s,g),cx=innerWidth/2+g.tx,gap=innerWidth>900?30:16,top=()=>s.getBoundingClientRect().top;
- const atoms=[...s.querySelectorAll(ROW+',h1,h2,h3,p,li,.list,.set ol')].filter(n=>n.getClientRects().length&&!n.closest('svg')&&(n.matches('.set ol')||!n.closest('.set ol')&&(n.matches(ROW)||!n.querySelector('h1,h2,h3,p,li')&&!n.parentElement.closest(ROW))));
+ const atoms=[...s.querySelectorAll(ROW+',h1,h2,h3,p,li,.list,.set ol')].filter(n=>n.getClientRects().length&&!n.closest('svg')&&!n.matches('.name')&&(n.matches('.set ol')||!n.closest('.set ol')&&(n.matches(ROW)||!n.querySelector('h1,h2,h3,p,li')&&!n.parentElement.closest(ROW))));
  const col=new Map(atoms.map(n=>{const c=(n.closest('.say,.go,.why>div,.duo>*,.left,.right,.tell')||s).getBoundingClientRect();return[n,g.side||((c.left+c.right)/2<cx?'l':'r')]}));
  for(let pass=0;pass<3;pass++){for(const n of atoms){const side=col.get(n);n.querySelector(':scope>.hug')?.remove();n.style.marginLeft=n.style.marginRight='';let b=n.getBoundingClientRect(),y=b.top-top();
    if(isRow(n)){const e=f(y-6,y+b.height+6);if(!e)continue;const d=side==='l'?b.right-(e[0]-gap):e[1]+gap-b.left;if(d>0){const pr=n.parentElement.getBoundingClientRect(),m=n.matches('.btn')?Math.max(0,side==='l'?b.left-pr.left:pr.right-b.right):b.width*.72;if(d>m)bad=true;n.style[side==='l'?'marginRight':'marginLeft']=Math.min(d,m)+'px';n.dataset.hug=1}continue}
-   let H=b.height;for(let k=0;k<4;k++){const pts=[];let W=0;for(let q=0;q<=H;q+=6){const e=f(y+q-16,y+q+16),d=e?Math.max(0,side==='l'?b.right-(e[0]-gap):e[1]+gap-b.left):0;pts.push([d,q]);W=Math.max(W,d)}
+   const cs=getComputedStyle(n),pt=parseFloat(cs.paddingTop)||0,pv=pt+(parseFloat(cs.paddingBottom)||0);y+=pt;let H=b.height-pv;for(let k=0;k<4;k++){const pts=[];let W=0;for(let q=0;q<=H;q+=6){const e=f(y+q-8,y+q+8),d=e?Math.max(0,side==='l'?b.right-(e[0]-gap):e[1]+gap-b.left):0;pts.push([d,q]);W=Math.max(W,d)}
     let i=n.querySelector(':scope>.hug');if(!W){i?.remove();break}W=Math.min(W,b.width*.8);if(!i){i=document.createElement('i');i.className='hug';i.setAttribute('aria-hidden','true');n.prepend(i)}
     const X=d=>(side==='l'?W-Math.min(d,W):Math.min(d,W)).toFixed(1)+'px ',e0=side==='l'?W+'px ':'0px ';i.style.cssText=`float:${side==='l'?'right':'left'};width:${W}px;height:${H}px;shape-outside:polygon(${e0}0px,${pts.map(p=>X(p[0])+p[1]+'px').join(',')},${e0}${H}px)`;
-    const h2=n.getBoundingClientRect().height;if(h2<=H+1)break;H=h2}}
+    const h2=n.getBoundingClientRect().height-pv;if(h2<=H+1)break;H=h2}}
   for(const n of s.querySelectorAll(RULE)){const b=n.getBoundingClientRect(),y=b.top-top(),e=f(y-5,y+5),side=g.side||((b.left+b.right)/2<cx?'l':'r');n.dataset.hug=1;n.style.setProperty('--cl',side==='r'&&e?Math.max(0,e[1]+gap-b.left)+'px':'0px');n.style.setProperty('--cr',side==='l'&&e?Math.max(0,b.right-e[0]+gap)+'px':'0px')}}return bad}
 const len=(v,S0)=>{v=v.trim();const n=parseFloat(v)||0;return v.endsWith('vw')?n*innerWidth/100:v.endsWith('%')?n*S0/100:n};
 function spot(s){const st=$('.stand'),off=()=>{R.classList.remove('fit')};if(!st)return off();const w=innerWidth,h=innerHeight,pos=s.dataset.pos,small=w<=900;

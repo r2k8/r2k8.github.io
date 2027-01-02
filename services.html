@@ -1,279 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | r2|k8 - Technology Consulting</title>
-    <link rel="canonical" href="https://r2k8.com/services.html">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://r2k8.com/services.html">
-    <meta property="og:title" content="Services | r2|k8 - Technology Consulting">
-    <meta property="og:description" content="Enterprise technology consulting, AI product strategy, and cloud architecture services by Rama S.">
-    <meta name="twitter:card" content="summary">
-    <meta name="description" content="Enterprise technology consulting, AI product strategy, and cloud architecture services by Rama S.">
-    
-    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
-    
-    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
-    <link rel="icon" href="favicon.ico?v=2" type="image/x-icon">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { syne: ['Syne', 'sans-serif'], inter: ['Inter', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
-                    colors: { background: '#050505', card: '#0f0f0f', bordercolor: '#1f1f1f', brand: '#04FF80' }
-                }
-            }
-        }
-    </script>
-    <style>
-        html { scroll-behavior: smooth; }
-        body { background-color: #050505; color: #fff; position: relative; overflow-x: hidden; }
-        
-        /* THE HOLOGRAPHIC PROJECTION */
-        .cyber-stencil {
-            position: absolute; top: 5%; right: 0%; width: 100%; height: 90vh;
-            background-image: url('assets/images/rama_stencil.jpg'); 
-            background-size: contain; background-position: center right; background-repeat: no-repeat;
-            mix-blend-mode: screen; 
-            filter: sepia(100%) hue-rotate(85deg) saturate(1000%) brightness(1.2) contrast(1.5);
-            opacity: 0.4; pointer-events: none; z-index: 0; 
-            animation: holo-float 6s ease-in-out infinite;
-            mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
-            -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
-        }
-        @media (min-width: 768px) { .cyber-stencil { right: -10%; width: 80%; } }
-        @keyframes holo-float { 0% { transform: translateY(0px); } 50% { transform: translateY(-15px); } 100% { transform: translateY(0px); } }
-
-        .scanlines {
-            position: absolute; inset: 0; background: repeating-linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0) 2px, rgba(0,0,0,0.4) 2px, rgba(0,0,0,0.4) 4px);
-            pointer-events: none; z-index: 1; 
-        }
-
-        @keyframes flicker { 0%, 18%, 22%, 25%, 53%, 57%, 100% { text-shadow: 0 0 10px rgba(4,255,128,0.6), 0 0 20px rgba(4,255,128,0.4); opacity: 1; } 20%, 24%, 55% { text-shadow: none; opacity: 0.8; } }
-        .neon-glow { color: #04FF80; animation: flicker 4s infinite alternate; }
-        @keyframes swing { 0% { transform: rotate(0deg); } 25% { transform: rotate(4deg); } 75% { transform: rotate(-4deg); } 100% { transform: rotate(0deg); } }
-        .logo-swing { display: inline-block; animation: swing 4s ease-in-out infinite; transform-origin: top center; }
-
-        .cyber-nav { position: relative; padding: 8px 16px; border: 1px solid #1f1f1f; color: #9ca3af; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; transition: all 0.3s ease; background: transparent; }
-        .cyber-nav:hover, .cyber-nav-active { border-color: #04FF80; color: #04FF80; background-color: rgba(4, 255, 128, 0.05); }
-        .cyber-nav::after { content: ''; position: absolute; bottom: -5px; left: -1px; right: -1px; height: 2px; background-color: transparent; transition: all 0.3s ease; }
-        .cyber-nav:hover::after, .cyber-nav-active::after { background-color: #04FF80; box-shadow: 0 0 8px rgba(4, 255, 128, 0.6); }
-
-        .glow-blue { text-shadow: 0 0 12px rgba(59, 130, 246, 0.6); }
-        .glow-purple { text-shadow: 0 0 12px rgba(168, 85, 247, 0.6); }
-        .glow-emerald { text-shadow: 0 0 12px rgba(16, 185, 129, 0.6); }
-        .glow-orange { text-shadow: 0 0 12px rgba(249, 115, 22, 0.6); }
-        .no-scroll { overflow: hidden; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Rama Sripathi</title>
+<meta name="description" content="AI setup for individuals and small companies, plus consulting: AI product strategy, cloud architecture, security and compliance, and global program delivery.">
+<link rel="canonical" href="https://r2k8.com/services.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://r2k8.com/services.html"><meta property="og:title" content="Services | Rama Sripathi"><meta property="og:description" content="AI setup for individuals and small companies, plus consulting: AI product strategy, cloud architecture, security and compliance, and global program delivery.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#d8e3f9">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="favicon.ico?v=2" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400..700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=12">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="font-inter selection:bg-brand selection:text-black">
-
-    <div class="cyber-stencil"></div>
-    <div class="scanlines"></div>
-    <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-brand shadow-[0_0_15px_#04FF80] z-[100]" style="width: 0%;"></div>
-
-    <nav class="border-b border-bordercolor bg-background/80 backdrop-blur-md sticky top-0 z-50 px-4 md:px-6 py-4">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-syne font-bold tracking-tight logo-swing neon-glow z-50">
-                r2<span class="text-white/40" style="text-shadow: none; animation: none;">|</span>k8
-            </a>
-            
-            <div class="hidden md:flex space-x-3 items-center">
-                <a href="services.html" class="cyber-nav cyber-nav-active">Services</a>
-                <a href="about.html" class="cyber-nav">Experience</a>
-                <a href="portfolio.html" class="cyber-nav">Portfolio</a>
-                <a href="contact.html" class="cyber-nav">Contact</a>
-                <a href="https://linkedin.com/in/r2k8" target="_blank" class="cyber-nav">LinkedIn</a>
-            </div>
-
-            <div class="hidden md:block">
-                <a href="contact.html" class="bg-white text-black font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-brand hover:shadow-[0_0_15px_#04FF80] transition-all duration-300">Get in Touch</a>
-            </div>
-
-            <button id="menu-open-btn" class="md:hidden text-brand hover:text-white transition z-50 p-2">
-                <svg class="w-8 h-8 drop-shadow-[0_0_5px_rgba(4,255,128,0.5)]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-            </button>
-        </div>
-    </nav>
-
-    <div id="mobile-menu" class="fixed inset-0 bg-[#050505] z-[60] flex flex-col opacity-0 pointer-events-none transition-opacity duration-300">
-        <div class="flex justify-between items-center px-4 py-4 border-b border-brand/40">
-            <span class="text-xl font-syne font-bold text-brand neon-glow italic">*Navigation</span>
-            <button id="menu-close-btn" class="text-brand border border-brand/50 hover:bg-brand hover:text-black transition p-1.5 rounded-lg">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-            </button>
-        </div>
-        <div class="flex flex-col items-center justify-center flex-grow space-y-10 font-mono text-lg tracking-widest">
-            <a href="index.html" class="text-white hover:text-brand transition">Home</a>
-            <a href="services.html" class="text-white hover:text-brand transition">Services</a>
-            <a href="about.html" class="text-white hover:text-brand transition">Experience</a>
-            <a href="portfolio.html" class="text-white hover:text-brand transition">Portfolio</a>
-            <a href="contact.html" class="text-white hover:text-brand transition">Contact</a>
-        </div>
-        <div class="p-6 border-t border-bordercolor text-center">
-            <a href="contact.html" class="block w-full border border-brand text-brand hover:bg-brand hover:text-black font-syne font-bold uppercase tracking-widest py-4 rounded-xl transition">Initiate Secure Comm</a>
-        </div>
-    </div>
-
-    <header class="max-w-4xl mx-auto text-center mt-12 md:mt-20 px-4 md:px-6 relative z-10">
-        <h1 class="text-4xl sm:text-5xl md:text-7xl font-syne font-extrabold mb-6 tracking-tighter uppercase break-words sm:break-normal">
-            Consulting <br class="md:hidden"> <span class="neon-glow" style="animation: none;">& Advisory.</span>
-        </h1>
-        <p class="text-base md:text-xl text-gray-400 mb-10 font-light max-w-3xl mx-auto leading-relaxed px-2">
-            Partnering with enterprise teams to architect scalable cloud solutions, drive AI product strategy, and navigate complex global compliance.
-        </p>
-    </header>
-
-    <div class="max-w-5xl mx-auto px-6 my-10 relative z-10">
-        <div class="w-full h-[1px] bg-gradient-to-r from-transparent via-brand to-transparent opacity-60 shadow-[0_0_15px_#04FF80]"></div>
-    </div>
-
-    <main class="max-w-7xl mx-auto px-4 md:px-6 mb-24 relative z-10">
-        <h2 class="text-2xl md:text-3xl font-syne font-bold text-center mb-12 uppercase italic text-gray-200">Core Expertise & Offerings</h2>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center md:text-left">
-            
-            <div class="bg-card border border-bordercolor p-8 md:p-10 rounded-[2.5rem] hover:border-blue-500/50 transition-colors duration-500 group relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-1 h-full bg-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.8)] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="h-12 w-12 bg-blue-500/10 text-blue-500 rounded-xl flex items-center justify-center mx-auto md:mx-0 mb-8 group-hover:scale-110 transition-transform">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                </div>
-                <h3 class="text-xl md:text-2xl font-syne font-bold text-white mb-4 group-hover:glow-blue transition">AI Product Strategy & Prototyping</h3>
-                <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                    Bridge the gap between emerging GenAI capabilities and tangible enterprise value. I help organizations define roadmaps for LLM integration (like Copilot), establish RAG architectures, and build rapid Python/Cursor MVPs to prove technical feasibility.
-                </p>
-                <div class="flex flex-wrap justify-center md:justify-start gap-2">
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">LLM Integration</span>
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">Rapid MVPs</span>
-                </div>
-            </div>
-
-            <div class="bg-card border border-bordercolor p-8 md:p-10 rounded-[2.5rem] hover:border-emerald-500/50 transition-colors duration-500 group relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-1 h-full bg-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.8)] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="h-12 w-12 bg-emerald-500/10 text-emerald-500 rounded-xl flex items-center justify-center mx-auto md:mx-0 mb-8 group-hover:scale-110 transition-transform">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
-                </div>
-                <h3 class="text-xl md:text-2xl font-syne font-bold text-white mb-4 group-hover:glow-emerald transition">Cloud Architecture & FinOps</h3>
-                <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                    Scale your infrastructure without scaling your budget. I provide architectural reviews, microservices consolidation strategies, and Azure/AWS optimization plans. Proven track record of reducing enterprise infrastructure spend by up to 40%.
-                </p>
-                <div class="flex flex-wrap justify-center md:justify-start gap-2">
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">Cost Optimization</span>
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">Microservices</span>
-                </div>
-            </div>
-
-            <div class="bg-card border border-bordercolor p-8 md:p-10 rounded-[2.5rem] hover:border-orange-500/50 transition-colors duration-500 group relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-1 h-full bg-orange-500 shadow-[0_0_15px_rgba(249,115,22,0.8)] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="h-12 w-12 bg-orange-500/10 text-orange-500 rounded-xl flex items-center justify-center mx-auto md:mx-0 mb-8 group-hover:scale-110 transition-transform">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                </div>
-                <h3 class="text-xl md:text-2xl font-syne font-bold text-white mb-4 group-hover:glow-orange transition">Enterprise Security & Compliance</h3>
-                <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                    Navigate complex, overlapping global regulations with confidence. I design compliance-as-code strategies and security reporting frameworks covering CRA, GDPR, ITAR, and GCC, ensuring your platforms are secure by default.
-                </p>
-                <div class="flex flex-wrap justify-center md:justify-start gap-2">
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">CRA / GDPR</span>
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">Threat Modeling</span>
-                </div>
-            </div>
-
-            <div class="bg-card border border-bordercolor p-8 md:p-10 rounded-[2.5rem] hover:border-purple-500/50 transition-colors duration-500 group relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-1 h-full bg-purple-500 shadow-[0_0_15px_rgba(168,85,247,0.8)] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="h-12 w-12 bg-purple-500/10 text-purple-500 rounded-xl flex items-center justify-center mx-auto md:mx-0 mb-8 group-hover:scale-110 transition-transform">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-                </div>
-                <h3 class="text-xl md:text-2xl font-syne font-bold text-white mb-4 group-hover:glow-purple transition">Global Program Execution</h3>
-                <p class="text-gray-400 text-sm leading-relaxed mb-6">
-                    Turn strategic roadmaps into shipped products. I lead multi-year, cross-functional programs—from Go-Local cloud expansions to massive vulnerability management migrations—managing executive stakeholders and unblocking matrixed engineering teams.
-                </p>
-                <div class="flex flex-wrap justify-center md:justify-start gap-2">
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">PMP® Certified</span>
-                    <span class="bg-background border border-bordercolor px-3 py-1 rounded-full text-[10px] text-gray-500 uppercase tracking-widest">Cross-Functional Delivery</span>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <section class="bg-[#030303] border-t border-b border-bordercolor py-24 relative z-10">
-        <div class="max-w-6xl mx-auto px-4 md:px-6">
-            <h2 class="text-2xl md:text-3xl font-syne font-bold text-center mb-12 uppercase italic text-gray-200">Engagement Models</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
-                <div class="bg-background border border-bordercolor p-8 rounded-[2rem] hover:border-brand transition-colors duration-300">
-                    <h4 class="text-white font-syne font-bold text-xl mb-3">Fractional Product Leadership</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
-                        Need senior oversight without a full-time hire? I embed with your team to define AI roadmaps, prioritize backlogs, and bridge the gap between business objectives and engineering execution.
-                    </p>
-                </div>
-                <div class="bg-background border border-bordercolor p-8 rounded-[2rem] hover:border-brand transition-colors duration-300">
-                    <h4 class="text-white font-syne font-bold text-xl mb-3">Architectural Review</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
-                        A focused, short-term engagement to analyze your current cloud footprint. I identify FinOps cost-saving opportunities, scalability bottlenecks, and data residency compliance gaps.
-                    </p>
-                </div>
-                <div class="bg-background border border-bordercolor p-8 rounded-[2rem] hover:border-brand transition-colors duration-300">
-                    <h4 class="text-white font-syne font-bold text-xl mb-3">Advisory & Consulting</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
-                        High-level strategic guidance for founders and executive teams. Providing insight into navigating M365 ecosystems, sovereign cloud launches, and enterprise security transformations.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="max-w-4xl mx-auto px-4 md:px-6 py-24 text-center relative z-10">
-        <h2 class="text-3xl md:text-4xl font-syne font-extrabold mb-6">Ready to scale your next initiative?</h2>
-        <p class="text-gray-400 mb-10 text-lg">Whether you are exploring AI integration or looking to optimize your cloud architecture, let's connect and discuss your roadmap.</p>
-        <a href="contact.html" class="inline-block bg-brand text-black font-syne font-bold uppercase tracking-widest text-sm px-8 py-4 rounded-full shadow-[0_0_20px_rgba(4,255,128,0.4)] hover:bg-white hover:shadow-[0_0_30px_rgba(255,255,255,0.6)] transition-all duration-300">
-            Start a Conversation
-        </a>
-    </section>
-
-    <footer class="border-t border-bordercolor py-12 bg-background text-center text-sm text-gray-500 relative z-10">
-        <p class="mb-4">© 2026 Rama S. | Technology Leader</p>
-        <div class="flex justify-center space-x-6 font-medium">
-            <a href="https://linkedin.com/in/r2k8" target="_blank" class="hover:text-white transition">LinkedIn</a>
-            <a href="https://github.com/r2k8" target="_blank" class="hover:text-white transition">GitHub</a>
-            <a href="mailto:r2k8@outlook.com" class="hover:text-white transition">Email</a>
-        </div>
-    </footer>
-
-    <script>
-        window.addEventListener('scroll', () => {
-            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
-            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrollPercentage = (scrollTop / scrollHeight) * 100;
-            document.getElementById('scroll-progress').style.width = scrollPercentage + '%';
-        });
-
-        const menuOpenBtn = document.getElementById('menu-open-btn');
-        const menuCloseBtn = document.getElementById('menu-close-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const body = document.body;
-
-        menuOpenBtn.addEventListener('click', () => {
-            mobileMenu.classList.remove('pointer-events-none', 'opacity-0');
-            mobileMenu.classList.add('opacity-100');
-            body.classList.add('no-scroll');
-        });
-
-        menuCloseBtn.addEventListener('click', () => {
-            mobileMenu.classList.remove('opacity-100');
-            mobileMenu.classList.add('opacity-0');
-            setTimeout(() => {
-                mobileMenu.classList.add('pointer-events-none');
-                body.classList.remove('no-scroll');
-            }, 300);
-        });
-    </script>
+<body>
+<header class="bar"><a class="logo" href="index.html" aria-label="r2k8 home">r2<span>|</span>k8<small>.com</small></a><nav aria-label="Main"><a href="index.html#career">Career</a><a href="index.html#launches">Launches</a><a href="index.html#work">Work</a><a href="index.html#projects">Side projects</a><a href="index.html#trading">Trading</a><a href="index.html#about">About</a><a href="https://sripathi.one" target="_blank" rel="noopener">Family site</a><a href="index.html#contact">Contact</a></nav><details class="menu"><summary>Menu</summary><div><a href="index.html#career">Career</a><a href="index.html#launches">Launches</a><a href="index.html#work">Work</a><a href="index.html#projects">Side projects</a><a href="index.html#trading">Trading</a><a href="index.html#about">About</a><a href="https://sripathi.one" target="_blank" rel="noopener">Family site</a><a href="index.html#contact">Contact</a></div></details></header>
+<div class="cam"><div class="stand"><div id="portrait"><img src="assets/portrait/poster.webp" width="900" height="900" alt="Illustrated portrait of Rama Sripathi"></div></div></div>
+<main>
+<section id="help" data-pos="right" data-scene="Services" tabindex="-1" aria-labelledby="h-help"><div class="left">
+<h1 id="h-help" class="jobh">Consulting and advisory</h1>
+<div class="four">
+<div><h3>AI product strategy</h3><p>A roadmap for using language models, grounded in your own data, and a working prototype to prove it.</p></div>
+<div><h3>Cloud architecture and cost</h3><p>Reviews, fewer moving parts, and Azure and AWS plans. I took one platform from 75 services to 40.</p></div>
+<div><h3>Security and compliance</h3><p>Reporting and controls for rules such as CRA, GDPR, ITAR and GCC, designed in from the start.</p></div>
+<div><h3>Global program delivery</h3><p>Multi-year programs across many teams, from country launches to large security migrations.</p></div>
+</div></div></section>
+<section id="ai-setup" data-pos="right" data-scene="AI setup" tabindex="-1" aria-labelledby="h-ai-setup"><div class="left">
+<h2 id="h-ai-setup" class="jobh">AI setup for you or your small company</h2>
+<div class="four">
+<div><h3>Find the busywork</h3><p>We list the tasks that eat your week and pick the few that AI can really take over.</p></div>
+<div><h3>Set up your assistant</h3><p>The right tool, connected to your own notes and files, so its answers fit you.</p></div>
+<div><h3>Automate the routine</h3><p>Email drafts, reports, reminders and filing run by themselves. You approve what matters.</p></div>
+<div><h3>Keep private things private</h3><p>Sensitive papers can stay with an AI model on your own computer.</p></div>
+</div>
+<p class="cta"><a class="btn" href="mailto:r2k8@outlook.com?subject=AI%20setup">Ask about AI setup</a><a class="u" href="index.html#ai">See how I use it myself</a></p></div></section>
+<section id="ways" data-pos="left" data-scene="Ways to work" tabindex="-1" aria-labelledby="h-ways"><div class="right">
+<h2 id="h-ways">Ways to work together</h2>
+<ul class="pts" style="margin-top:clamp(16px,4vh,40px)">
+<li><b>Fractional product leadership</b><span>I join your team part-time to set the AI roadmap, order the backlog and keep business and engineering on one plan.</span></li>
+<li><b>Architecture review</b><span>A short, focused look at your cloud: cost, bottlenecks and data-residency gaps.</span></li>
+<li><b>Advisory</b><span>Guidance for founders and executives on Microsoft 365, sovereign clouds and security change.</span></li></ul>
+<p style="margin-top:20px"><a class="btn" href="index.html#contact">Start a conversation</a></p></div></section>
+</main>
+<button type="button" class="next" data-end="index.html#contact|Contact"><span>Next</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+<script src="assets/site.js?v=5"></script>
 <script defer src="/_t/c.js"></script>
 </body>
 </html>

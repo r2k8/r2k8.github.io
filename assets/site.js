@@ -6,7 +6,19 @@ function show(i,how){i=(i+S.length)%S.length;if(i===at)return;const first=at<0;a
  S.forEach((s,k)=>{s.classList.toggle('on',k===i);s.inert=k!==i});S[i].scrollTop=0;if(!first)S[i].focus({preventScroll:true});
  $$('nav a[href^="#"],.menu a[href^="#"],.tabs a').forEach(a=>a.getAttribute('href')==='#'+ids[i]?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  const n=(i+1)%S.length;label.textContent=n?names[n]:end[1];if(how==='push')history.pushState(null,'','#'+ids[i]);else if(how)history.replaceState(null,'','#'+ids[i]);
- const look={left:.75,right:-.75}[R.dataset.pos]||0;setTimeout(()=>dispatchEvent(new CustomEvent('look',{detail:look})),500);R.dispatchEvent(new CustomEvent('scene',{detail:ids[i]}))}
+ const f=fit(S[i]),look=f?f.look:[{left:.75,right:-.75}[R.dataset.pos]||0,.05,1];setTimeout(()=>dispatchEvent(new CustomEvent('look',{detail:look})),500);R.dispatchEvent(new CustomEvent('scene',{detail:ids[i]}))}
+// the face stays on every screen: where the words need the space, it takes the free spot that is left and turns to them
+function fit(s){const st=$('.stand'),off=()=>{R.classList.remove('fit')};if(!st)return off();const w=innerWidth,h=innerHeight,pos=s.dataset.pos,small=w<=900;
+ if(!(pos==='none'||small&&pos!=='center'&&!(s.dataset.prop==='cap')))return off();
+ const top=s.getBoundingClientRect().top,boxes=[],tw=document.createTreeWalker(s,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT),g=document.createRange();
+ while(tw.nextNode()){const n=tw.currentNode;if(n.nodeType===3){if(!n.data.trim())continue;g.selectNodeContents(n);boxes.push(...g.getClientRects())}else if(n.matches('img,svg,canvas,button,input,a.btn,.steps li'))boxes.push(n.getBoundingClientRect())}
+ const S0=st.offsetWidth,cap=small?.92*S0:Math.min(.3*h,270),hint=!small&&s.dataset.face;let best;
+ for(const c of hint?[+hint]:small?(s.id==='launches'?[.19]:[.5,.19]):[.1,.16,.24,.5,.62]){let V=cap;for(let k=0;k<3;k++){const hw=V*.5,x=c*w;let low=0;for(const r of boxes)if(r.width&&r.height&&r.right>x-hw&&r.left<x+hw)low=Math.max(low,r.bottom-top);V=Math.min(cap,h-low-14)}
+  if(small&&c===.5&&V<215)V=0;if(small&&c!==.5)V=Math.min(V,s.id==='launches'?150:170);if(!best||V>best.V+12)best={V,c}}
+ let{V,c}=best;if(V<46)return off();const z=Math.min(small?1:.9,V/(.6*S0)),p=s.dataset.prop?.045:.07;V=Math.min(V,.84*S0*z);
+ const T=st.offsetTop;st.style.setProperty('--fx',(c-.5)*w+'px');st.style.setProperty('--fy',h-V-T-S0*(.8-(.8-p)*z)+'px');st.style.setProperty('--fz',z);R.classList.add('fit');return{look:c<.45?[.85,-.45,2.1]:c>.55?[-.85,-.45,2.1]:[0,-.5,1]}}
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>fit(S[at]),120)});document.fonts?.ready.then(()=>at>=0&&fit(S[at]));
+const ls=$('#list');if(ls&&window.ResizeObserver)new ResizeObserver(()=>at>=0&&fit(S[at])).observe(ls);
 const from=()=>Math.max(0,ids.indexOf(location.hash.slice(1)));
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const i=ids.indexOf(a.getAttribute('href').slice(1));if(i<0)return;e.preventDefault();const d=a.closest('details');if(d)d.open=false;show(i,'push')});
 addEventListener('popstate',()=>show(from()));next.onclick=()=>{if(at===S.length-1&&end[0])location.href=end[0];else show(at+1,'push')};
@@ -20,5 +32,5 @@ addEventListener('keydown',e=>{if(e.target.closest('input')||e.metaKey||e.ctrlKe
 
 show(from());
 // the moving portrait loads after the page; the still picture stays when motion or data is limited
-addEventListener('load',()=>{if(!$('#portrait')||reduce||navigator.connection?.saveData)return;setTimeout(()=>import(new URL('assets/portrait/portrait.js?v=5',document.baseURI).href).catch(()=>{}),150)});
+addEventListener('load',()=>{if(!$('#portrait')||reduce||navigator.connection?.saveData)return;setTimeout(()=>import(new URL('assets/portrait/portrait.js?v=6',document.baseURI).href).catch(()=>{}),150)});
 })();

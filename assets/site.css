@@ -146,3 +146,9 @@ p,li{text-wrap:pretty}.when,.job .t{color:var(--go);font-weight:600;font-variant
 @media (max-width:900px) and (max-height:740px){.trade .aihead p{display:none}}
 #portrait canvas{top:-70%;bottom:auto;height:170%!important}
 @media (max-width:900px){.trade{gap:9px}.steps{gap:11px}.steps li{padding:7px 14px}.why{padding-top:8px}}
+
+.js .stand{z-index:1}.js.fit .stand{transform:translate(calc(-50% + var(--fx)),var(--fy)) scale(var(--fz))}
+@media (min-width:901px){.map{max-height:calc(100dvh - 360px)}}
+/* nothing sits on the person: the next button keeps to the free side */
+@media (min-width:901px){.js[data-pos=right] .next{right:auto;left:calc(var(--pad) - 4px);color:var(--ink)}}
+@media (max-width:900px){.js .next{right:14px;transform:none;width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center}.js .next span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.js .next svg{margin:0}}

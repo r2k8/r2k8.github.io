@@ -2,7 +2,7 @@
 (function(){
 const R=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const S=$$('[data-scene]'),ids=S.map(s=>s.id),names=S.map(s=>s.dataset.scene),next=$('.next'),label=$('.next span');const end=next.dataset.end?next.dataset.end.split('|'):['','Back to start'];let at=-1,busy=0;
-function show(i,how){i=(i+S.length)%S.length;if(i===at)return;const first=at<0;at=i;busy=performance.now()+850;R.dataset.at=ids[i];R.dataset.pos=S[i].dataset.pos||'none';
+function show(i,how){i=(i+S.length)%S.length;if(i===at)return;const first=at<0;at=i;busy=performance.now()+850;R.dataset.at=ids[i];R.dataset.pos=S[i].dataset.pos||'none';const prop=S[i].dataset.prop||'';R.dataset.prop=prop;dispatchEvent(new CustomEvent('prop',{detail:prop}));
  S.forEach((s,k)=>{s.classList.toggle('on',k===i);s.inert=k!==i});S[i].scrollTop=0;if(!first)S[i].focus({preventScroll:true});
  $$('nav a[href^="#"],.menu a[href^="#"],.tabs a').forEach(a=>a.getAttribute('href')==='#'+ids[i]?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  const n=(i+1)%S.length;label.textContent=n?names[n]:end[1];if(how==='push')history.pushState(null,'','#'+ids[i]);else if(how)history.replaceState(null,'','#'+ids[i]);
@@ -20,5 +20,5 @@ addEventListener('keydown',e=>{if(e.target.closest('input')||e.metaKey||e.ctrlKe
 
 show(from());
 // the moving portrait loads after the page; the still picture stays when motion or data is limited
-addEventListener('load',()=>{if(!$('#portrait')||reduce||navigator.connection?.saveData)return;setTimeout(()=>import(new URL('assets/portrait/portrait.js',document.baseURI).href).catch(()=>{}),150)});
+addEventListener('load',()=>{if(!$('#portrait')||reduce||navigator.connection?.saveData)return;setTimeout(()=>import(new URL('assets/portrait/portrait.js?v=5',document.baseURI).href).catch(()=>{}),150)});
 })();

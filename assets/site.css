@@ -152,3 +152,5 @@ p,li{text-wrap:pretty}.when,.job .t{color:var(--go);font-weight:600;font-variant
 /* nothing sits on the person: the next button keeps to the free side */
 @media (min-width:901px){.js[data-pos=right] .next{right:auto;left:calc(var(--pad) - 4px);color:var(--ink)}}
 @media (max-width:900px){.js .next{right:14px;transform:none;width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center}.js .next span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.js .next svg{margin:0}}
+.flow .n.stop rect{fill:#fff3ec;stroke:#b4481a;stroke-dasharray:5 5}.flow .n.stop text{fill:#8f3510}.tflow{margin:0}.tflow .tt{display:none}.trade{gap:clamp(12px,3.2vh,36px)}
+@media (max-width:900px){.tflow .tt{display:block;width:100%;height:min(33dvh,290px)}.tflow .tt .n .s{font-size:13px}}
